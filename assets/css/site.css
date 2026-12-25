@@ -824,6 +824,7 @@ html[data-copy="gu"] .landing h1{font-size:clamp(2.5rem,5.6vw,4.4rem)}
 .chai h1 em{display:block}
 .chai__stage{position:relative;justify-self:center;width:min(100%,400px)}
 .chai__cup{position:absolute;left:-40%;bottom:-5%;width:50%;z-index:3;filter:drop-shadow(0 16px 18px rgba(60,30,10,.35))}
+@media (min-width:901px) and (max-width:1200px){.chai__cup{left:-14%;bottom:-9%;width:38%}}
 .chai__cup .steam{fill:none;stroke:var(--ink-soft);stroke-width:4;stroke-linecap:round;opacity:.55}
 @media (prefers-reduced-motion:no-preference){
   html:not(.static):not(.motion-off) .chai__cup .steam{animation:steam 4.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
