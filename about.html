@@ -8,7 +8,7 @@
 <meta name="description" content="Love N Care Senior Center is an adult day center in Downers Grove, Illinois. Our purpose, our three years, our community, our kitchen and the people who lead us.">
 <link rel="icon" type="image/png" href="assets/brand/lovencare-logo-500.png">
 <link rel="stylesheet" href="assets/css/site.css">
-<script>(function(d){var c=' js',q=location.search;try{if(sessionStorage.getItem('lnc-text')==='large')c+=' text-large';if(sessionStorage.getItem('lnc-motion')==='off')c+=' motion-off'}catch(e){}if(/[?&]static=1/.test(q))c+=' static';d.documentElement.className+=c})(document)</script>
+<script>(function(d){var c=' js',q=location.search,h=d.documentElement,l=null,m=/[?&]lang=(en|gu|hi)\b/.exec(q);try{if(sessionStorage.getItem('lnc-text')==='large')c+=' text-large';if(sessionStorage.getItem('lnc-motion')==='off')c+=' motion-off'}catch(e){}try{l=localStorage.getItem('lnc-lang')}catch(e){}if(m)l=m[1];if(!l){var n=(navigator.language||'').slice(0,2).toLowerCase();if(n==='gu'||n==='hi')l=n}if(l==='gu'||l==='hi'){h.setAttribute('data-copy',l);h.setAttribute('lang',l)}if(/[?&]static=1/.test(q))c+=' static';h.className+=c})(document)</script>
 </head>
 <body class="">
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs>
@@ -29,23 +29,29 @@
 <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6.500L21 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
-<a class="skip" href="#main">Skip to main content</a>
+<a class="skip" href="#main"><span data-l="en">Skip to main content</span><span data-l="gu" lang="gu">મુખ્ય વિગત પર જાઓ</span><span data-l="hi" lang="hi">मुख्य सामग्री पर जाएँ</span></a>
 <aside class="preview" aria-label="About this preview">
-  <p><strong>Private concept preview</strong> prepared for Love N Care Senior Center. Not the live website. Forms and calls are simulated.</p>
+  <p><span data-l="en"><strong>Private concept preview</strong> prepared for Love N Care Senior Center. Not the live website. Forms and calls are simulated.</span><span data-l="gu" lang="gu"><strong>ખાનગી કન્સેપ્ટ પ્રિવ્યૂ</strong>, Love N Care Senior Center માટે તૈયાર કરેલું. આ સાચી વેબસાઇટ નથી. ફોર્મ અને ફોન ફક્ત નમૂના માટે છે.</span><span data-l="hi" lang="hi"><strong>निजी कॉन्सेप्ट प्रीव्यू</strong>, Love N Care Senior Center के लिए तैयार किया गया। यह असली वेबसाइट नहीं है। फ़ॉर्म और फ़ोन केवल नमूने के लिए हैं।</span></p>
 </aside>
 
 <div class="util">
   <div class="wrap util__in">
-    <p class="util__hello"><span lang="gu">ભલે પધાર્યા</span><span class="util__hello-en">Welcome</span></p>
+    <p class="util__hello"><span lang="gu">ભલે પધાર્યા</span><span class="util__hello-en"><span data-l="en">Welcome</span><span data-l="gu" lang="gu">સ્વાગત છે</span><span data-l="hi" lang="hi">स्वागत है</span></span></p>
     <div class="util__tools">
+      <div class="langswitch" role="group" aria-label="Language / ભાષા / भाषा">
+  <button type="button" class="langswitch__btn" data-copy-lang="en" aria-pressed="true" lang="en">English</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="gu" aria-pressed="false" lang="gu">ગુજરાતી</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+</div>
+
       <div class="textsize" role="group" aria-label="Text size">
-        <span class="textsize__label" aria-hidden="true">Text size</span>
-        <button type="button" class="textsize__btn" data-text="normal" aria-pressed="true"><span aria-hidden="true">A</span><span class="vh">Standard text size</span></button>
-        <button type="button" class="textsize__btn textsize__btn--lg" data-text="large" aria-pressed="false"><span aria-hidden="true">A+</span><span class="vh">Larger text size</span></button>
+        <span class="textsize__label" aria-hidden="true"><span data-l="en">Text size</span><span data-l="gu" lang="gu">અક્ષરનું કદ</span><span data-l="hi" lang="hi">अक्षर का आकार</span></span>
+        <button type="button" class="textsize__btn" data-text="normal" aria-pressed="true"><span aria-hidden="true">A</span><span class="vh"><span data-l="en">Standard text size</span><span data-l="gu" lang="gu">સામાન્ય અક્ષર</span><span data-l="hi" lang="hi">सामान्य अक्षर</span></span></button>
+        <button type="button" class="textsize__btn textsize__btn--lg" data-text="large" aria-pressed="false"><span aria-hidden="true">A+</span><span class="vh"><span data-l="en">Larger text size</span><span data-l="gu" lang="gu">મોટા અક્ષર</span><span data-l="hi" lang="hi">बड़े अक्षर</span></span></button>
       </div>
-      <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false">Pause motion</button>
-      <span class="util__hours">Monday to Friday, 9 am to 5 pm</span>
-      <a class="util__call" href="tel:+16309849277"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call (630) 984-9277</a>
+      <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
+      <span class="util__hours"><span data-l="en">Monday to Friday, 9 am to 5 pm</span><span data-l="gu" lang="gu">સોમથી શુક્ર, સવારે 9 થી સાંજે 5</span><span data-l="hi" lang="hi">सोम से शुक्र, सुबह 9 से शाम 5</span></span>
+      <a class="util__call" href="tel:+16309849277"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call (630) 984-9277</span><span data-l="gu" lang="gu">(630) 984-9277 પર ફોન કરો</span><span data-l="hi" lang="hi">(630) 984-9277 पर फ़ोन करें</span></a>
     </div>
   </div>
 </div>
@@ -57,42 +63,48 @@
     </a>
     <nav class="nav" aria-label="Main">
       <ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="our-day.html">Our day</a></li>
-<li><a href="getting-started.html">What to expect</a></li>
-<li><a href="about.html" aria-current="page">About</a></li>
-<li><a href="gallery.html">Photos</a></li>
-<li><a href="locations.html">Locations</a></li>
-<li><a href="questions.html">Questions and contact</a></li>
+<li><a href="index.html"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="our-day.html"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="getting-started.html"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="about.html" aria-current="page"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="gallery.html"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="locations.html"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="questions.html"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
       </ul>
     </nav>
-    <a class="btn btn--primary bar__cta" href="questions.html#visit">Arrange a visit</a>
-    <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span>Menu</span></button>
+    <a class="btn btn--primary bar__cta" href="questions.html#visit"><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
+    <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span><span data-l="en">Menu</span><span data-l="gu" lang="gu">મેનુ</span><span data-l="hi" lang="hi">मेनू</span></span></button>
   </div>
 </header>
 <dialog class="menu" id="menu" aria-labelledby="menu-title">
   <div class="menu__in">
     <div class="menu__top">
-      <p class="menu__title" id="menu-title"><span lang="gu">ભલે પધાર્યા</span> <span>Welcome</span></p>
-      <button type="button" class="menu__close" data-menu-close><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Close</span></button>
+      <p class="menu__title" id="menu-title"><span lang="gu">ભલે પધાર્યા</span> <span><span data-l="en">Welcome</span><span data-l="gu" lang="gu">સ્વાગત છે</span><span data-l="hi" lang="hi">स्वागत है</span></span></p>
+      <button type="button" class="menu__close" data-menu-close><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span><span data-l="en">Close</span><span data-l="gu" lang="gu">બંધ કરો</span><span data-l="hi" lang="hi">बंद करें</span></span></button>
     </div>
+    <div class="menu__lang"><div class="langswitch" role="group" aria-label="Language / ભાષા / भाषा">
+  <button type="button" class="langswitch__btn" data-copy-lang="en" aria-pressed="true" lang="en">English</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="gu" aria-pressed="false" lang="gu">ગુજરાતી</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+</div>
+</div>
     <nav aria-label="Main, mobile">
       <ul class="menu__list">
-<li><a href="index.html" class="menu__link">Home</a></li>
-<li><a href="our-day.html" class="menu__link">Our day</a></li>
-<li><a href="getting-started.html" class="menu__link">What to expect</a></li>
-<li><a href="about.html" aria-current="page" class="menu__link">About</a></li>
-<li><a href="gallery.html" class="menu__link">Photos</a></li>
-<li><a href="locations.html" class="menu__link">Locations</a></li>
-<li><a href="questions.html" class="menu__link">Questions and contact</a></li>
+<li><a href="index.html" class="menu__link"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="our-day.html" class="menu__link"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="getting-started.html" class="menu__link"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="about.html" aria-current="page" class="menu__link"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="gallery.html" class="menu__link"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="locations.html" class="menu__link"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="questions.html" class="menu__link"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
       </ul>
     </nav>
     <div class="menu__actions">
-      <a class="btn btn--primary" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg>Arrange a visit</a>
-      <a class="btn btn--ghost" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call (630) 984-9277</a>
+      <a class="btn btn--primary" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
+      <a class="btn btn--ghost" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call (630) 984-9277</span><span data-l="gu" lang="gu">(630) 984-9277 પર ફોન કરો</span><span data-l="hi" lang="hi">(630) 984-9277 पर फ़ोन करें</span></a>
     </div>
-    <p class="menu__meta">6400 Woodward Ave, Suite A, Downers Grove, IL 60516<br>Monday to Friday, 9 am to 5 pm</p>
-    <button type="button" class="motion-toggle motion-toggle--menu" data-motion-toggle aria-pressed="false">Pause motion</button>
+    <p class="menu__meta">6400 Woodward Ave, Suite A, Downers Grove, IL 60516<br><span data-l="en">Monday to Friday, 9 am to 5 pm</span><span data-l="gu" lang="gu">સોમથી શુક્ર, સવારે 9 થી સાંજે 5</span><span data-l="hi" lang="hi">सोम से शुक्र, सुबह 9 से शाम 5</span></p>
+    <button type="button" class="motion-toggle motion-toggle--menu" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
   </div>
 </dialog>
 
@@ -108,9 +120,9 @@
 </svg></div>
   <div class="wrap phero__in">
     <div>
-      <p class="eyebrow">About us</p>
-      <h1 id="page-title">Embracing the <em>golden years.</em></h1>
-      <p class="lede">Love N Care Senior Center is an adult day center in Downers Grove, Illinois. For the people who come here it is, in our own phrase, your home away from home.</p>
+      <p class="eyebrow"><span data-l="en">About us</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></p>
+      <h1 id="page-title"><span data-l="en">Embracing the <em>golden years.</em></span><span data-l="gu" lang="gu"><em>સોનેરી વર્ષોને</em> પ્રેમથી આવકારીએ.</span><span data-l="hi" lang="hi"><em>सुनहरे वर्षों</em> को प्यार से अपनाएँ।</span></h1>
+      <p class="lede"><span data-l="en">Love N Care Senior Center is an adult day center in Downers Grove, Illinois. For the people who come here it is, in our own phrase, your home away from home.</span><span data-l="gu" lang="gu">Love N Care Senior Center એ Downers Grove, Illinois માં આવેલું વડીલો માટેનું ડે સેન્ટર છે. અહીં આવનારા લોકો માટે તે, અમારા પોતાના શબ્દોમાં, ઘરથી દૂર તમારું ઘર છે.</span><span data-l="hi" lang="hi">Love N Care Senior Center, Downers Grove, Illinois में बुज़ुर्गों के लिए डे सेंटर है। यहाँ आने वालों के लिए यह, हमारे अपने शब्दों में, घर से दूर आपका घर है।</span></p>
       <p class="hello" style="margin:22px 0 0"><span lang="gu">ઘરથી દૂર એક ઘર</span></p>
     </div>
     <div class="phero__stage">
@@ -121,20 +133,20 @@
 
 <section class="section ground-cream" aria-labelledby="purpose-title">
   <div class="wrap purpose reveal">
-    <p class="eyebrow" style="justify-content:center">What we believe</p>
-    <h2 id="purpose-title" class="words">Every individual deserves a life of <em>purpose, connection and joy.</em></h2>
-    <p class="lede">Growing older should come with grace and dignity. Our work is to make the weekdays full: friends to sit with, things to do, a good lunch, and caring support close at hand.</p>
+    <p class="eyebrow" style="justify-content:center"><span data-l="en">What we believe</span><span data-l="gu" lang="gu">અમે શું માનીએ છીએ</span><span data-l="hi" lang="hi">हम क्या मानते हैं</span></p>
+    <h2 id="purpose-title" class="words"><span data-l="en">Every individual deserves a life of <em>purpose, connection and joy.</em></span><span data-l="gu" lang="gu">દરેક વ્યક્તિ <em>હેતુ, સંગાથ અને આનંદથી</em> ભરેલા જીવનની હકદાર છે.</span><span data-l="hi" lang="hi">हर व्यक्ति <em>उद्देश्य, जुड़ाव और खुशी</em> से भरे जीवन का हक़दार है।</span></h2>
+    <p class="lede"><span data-l="en">Growing older should come with grace and dignity. Our work is to make the weekdays full: friends to sit with, things to do, a good lunch, and caring support close at hand.</span><span data-l="gu" lang="gu">ઉંમર વધે ત્યારે જીવનમાં સહજતા અને ગરિમા રહેવી જોઈએ. અમારું કામ સોમવારથી શુક્રવારના દિવસોને ભર્યા ભર્યા બનાવવાનું છે: સાથે બેસવા મિત્રો, કરવા માટે પ્રવૃત્તિઓ, સારું બપોરનું ભોજન, અને નજીકમાં જ કાળજીભર્યો સાથ.</span><span data-l="hi" lang="hi">उम्र बढ़ने के साथ जीवन में सहजता और गरिमा बनी रहनी चाहिए। हमारा काम है कि सोमवार से शुक्रवार के दिन भरे-पूरे हों: साथ बैठने को दोस्त, करने को कुछ न कुछ, दोपहर का अच्छा भोजन, और पास ही में देखभाल भरा सहारा।</span></p>
   </div>
 </section>
 
 <section class="section" aria-labelledby="years-title">
   <div class="wrap years__in">
     <div class="reveal">
-      <p class="eyebrow">Our story so far</p>
-      <h2 id="years-title" class="vh">Three years in Downers Grove</h2>
-      <p class="years__num" aria-hidden="true"><span data-count="3">3</span><small>years in Downers Grove</small></p>
-      <p class="lede" style="margin-top:28px">In December 2026 we celebrated our third anniversary at 6400 Woodward Avenue, with dancing, gold balloons and one very large group photo.</p>
-      <p class="muted" style="margin-top:18px">We are open Monday to Friday, 9 am to 5 pm. Members spend the day with us and go home each evening.</p>
+      <p class="eyebrow"><span data-l="en">Our story so far</span><span data-l="gu" lang="gu">અત્યાર સુધીની અમારી વાત</span><span data-l="hi" lang="hi">अब तक की हमारी कहानी</span></p>
+      <h2 id="years-title" class="vh"><span data-l="en">Three years in Downers Grove</span><span data-l="gu" lang="gu">Downers Grove માં ત્રણ વર્ષ</span><span data-l="hi" lang="hi">Downers Grove में तीन साल</span></h2>
+      <p class="years__num" aria-hidden="true"><span data-count="3">3</span><small><span data-l="en">years in Downers Grove</span><span data-l="gu" lang="gu">વર્ષ Downers Grove માં</span><span data-l="hi" lang="hi">साल Downers Grove में</span></small></p>
+      <p class="lede" style="margin-top:28px"><span data-l="en">In December 2026 we celebrated our third anniversary at 6400 Woodward Avenue, with dancing, gold balloons and one very large group photo.</span><span data-l="gu" lang="gu">ડિસેમ્બર 2026 માં અમે 6400 Woodward Avenue ખાતે અમારી ત્રીજી વર્ષગાંઠ ઉજવી, નૃત્ય, સોનેરી ફુગ્ગા અને એક ખૂબ મોટા ગ્રુપ ફોટા સાથે.</span><span data-l="hi" lang="hi">दिसंबर 2026 में हमने 6400 Woodward Avenue पर अपनी तीसरी सालगिरह मनाई, नाच, सुनहरे गुब्बारों और एक बहुत बड़ी ग्रुप फ़ोटो के साथ।</span></p>
+      <p class="muted" style="margin-top:18px"><span data-l="en">We are open Monday to Friday, 9 am to 5 pm. Members spend the day with us and go home each evening.</span><span data-l="gu" lang="gu">અમે સોમવારથી શુક્રવાર, સવારે 9 થી સાંજે 5 સુધી ખુલ્લા છીએ. સભ્યો દિવસ અમારી સાથે વિતાવે છે અને દરરોજ સાંજે ઘરે જાય છે.</span><span data-l="hi" lang="hi">हम सोमवार से शुक्रवार, सुबह 9 से शाम 5 बजे तक खुले रहते हैं। सदस्य दिन हमारे साथ बिताते हैं और हर शाम घर लौट जाते हैं।</span></p>
     </div>
     <figure class="photo years__photo reveal" style="--d:1"><picture><source type="image/webp" srcset="assets/img/anniversary-saris-640.webp 640w, assets/img/anniversary-saris-1280.webp 1280w" sizes="(min-width: 900px) 52vw, 100vw"><img src="assets/img/anniversary-saris-1280.jpg" srcset="assets/img/anniversary-saris-640.jpg 640w, assets/img/anniversary-saris-1280.jpg 1280w" sizes="(min-width: 900px) 52vw, 100vw" width="1280" height="720" alt="Women in red, blue and green saris stand in a row beneath gold number 3 balloons at the third anniversary celebration." loading="lazy" decoding="async" style="object-position:50% 55%"></picture></figure>
   </div>
@@ -147,12 +159,12 @@
       <figure class="photo"><picture><source type="image/webp" srcset="assets/img/independence-day-640.webp 640w, assets/img/independence-day-1280.webp 1280w" sizes="(min-width: 900px) 22vw, 44vw"><img src="assets/img/independence-day-1280.jpg" srcset="assets/img/independence-day-640.jpg 640w, assets/img/independence-day-1280.jpg 1280w" sizes="(min-width: 900px) 22vw, 44vw" width="1280" height="720" alt="A crowd of women dressed in orange, white and green wave small Indian flags outdoors." loading="lazy" decoding="async" style="object-position:70% 50%"></picture></figure>
     </div>
     <div class="reveal" style="--d:1">
-      <p class="eyebrow">Community life</p>
-      <h2 id="community-title">A community that celebrates <em style="color:var(--marigold)">everything.</em></h2>
-      <p>Navratri garba and dandiya. Dussehra. Karwa Chauth with mehndi. Diwali and Dhanteras, Annakut, Tulsi Vivah, Dev Diwali and Geeta Jayanti puja. Halloween, Christmas carols and Independence Day. A birthday party with karaoke every month.</p>
-      <p>In between come temple visits, shopping trips, park picnics and dance performances at a community center.</p>
-      <p><strong>We welcome individuals from all backgrounds.</strong></p>
-      <p style="margin-top:22px"><a class="more" href="gallery.html">See life at the center <svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></p>
+      <p class="eyebrow"><span data-l="en">Community life</span><span data-l="gu" lang="gu">સમુદાયનું જીવન</span><span data-l="hi" lang="hi">समुदाय का जीवन</span></p>
+      <h2 id="community-title"><span data-l="en">A community that celebrates <em style="color:var(--marigold)">everything.</em></span><span data-l="gu" lang="gu">એક એવો સમુદાય જે <em style="color:var(--marigold)">બધું જ ઉજવે છે.</em></span><span data-l="hi" lang="hi">एक ऐसा समुदाय जो <em style="color:var(--marigold)">सब कुछ मनाता है।</em></span></h2>
+      <p><span data-l="en">Navratri garba and dandiya. Dussehra. Karwa Chauth with mehndi. Diwali and Dhanteras, Annakut, Tulsi Vivah, Dev Diwali and Geeta Jayanti puja. Halloween, Christmas carols and Independence Day. A birthday party with karaoke every month.</span><span data-l="gu" lang="gu">નવરાત્રીના ગરબા અને દાંડિયા. દશેરા. મહેંદી સાથે કરવા ચોથ. દિવાળી અને ધનતેરસ, અન્નકૂટ, તુલસી વિવાહ, દેવ દિવાળી અને ગીતા જયંતીની પૂજા. હેલોવીન, ક્રિસમસ કેરોલ અને સ્વતંત્રતા દિવસ. દર મહિને કેરીઓકે સાથે જન્મદિવસની પાર્ટી.</span><span data-l="hi" lang="hi">नवरात्रि का गरबा और डांडिया। दशहरा। मेहंदी के साथ करवा चौथ। दिवाली और धनतेरस, अन्नकूट, तुलसी विवाह, देव दिवाली और गीता जयंती की पूजा। हैलोवीन, क्रिसमस कैरल और स्वतंत्रता दिवस। हर महीने कराओके के साथ जन्मदिन की पार्टी।</span></p>
+      <p><span data-l="en">In between come temple visits, shopping trips, park picnics and dance performances at a community center.</span><span data-l="gu" lang="gu">વચ્ચે વચ્ચે મંદિરની મુલાકાતો, ખરીદી માટેની સફર, પાર્કમાં પિકનિક અને એક કમ્યુનિટી સેન્ટરમાં નૃત્યના કાર્યક્રમો પણ થાય છે.</span><span data-l="hi" lang="hi">बीच-बीच में मंदिर जाना, खरीदारी के लिए बाहर जाना, पार्क में पिकनिक और एक कम्युनिटी सेंटर में नृत्य के कार्यक्रम भी होते हैं।</span></p>
+      <p><strong><span data-l="en">We welcome individuals from all backgrounds.</span><span data-l="gu" lang="gu">અમે દરેક પૃષ્ઠભૂમિના લોકોને આવકારીએ છીએ.</span><span data-l="hi" lang="hi">हम हर पृष्ठभूमि के लोगों का स्वागत करते हैं।</span></strong></p>
+      <p style="margin-top:22px"><a class="more" href="gallery.html"><span data-l="en">See life at the center</span><span data-l="gu" lang="gu">સેન્ટરનું જીવન જુઓ</span><span data-l="hi" lang="hi">सेंटर का जीवन देखिए</span> <svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></p>
     </div>
   </div>
 </section>
@@ -160,10 +172,10 @@
 <section class="section" aria-labelledby="kitchen-title">
   <div class="wrap split">
     <div class="reveal">
-      <p class="eyebrow">The kitchen</p>
-      <h2 id="kitchen-title">Lunch is where the <em>day comes together.</em></h2>
-      <p class="muted">Our kitchen serves healthy Indian options. The food is nutritious, and it is eaten together, at shared tables, with plenty of conversation.</p>
-      <p class="muted">If your parent has dietary needs, tell us. We would rather talk it through before the first day than guess.</p>
+      <p class="eyebrow"><span data-l="en">The kitchen</span><span data-l="gu" lang="gu">રસોડું</span><span data-l="hi" lang="hi">रसोई</span></p>
+      <h2 id="kitchen-title"><span data-l="en">Lunch is where the <em>day comes together.</em></span><span data-l="gu" lang="gu">બપોરનું ભોજન જ <em>આખા દિવસને જોડે છે.</em></span><span data-l="hi" lang="hi">दोपहर का भोजन ही <em>पूरे दिन को जोड़ता है।</em></span></h2>
+      <p class="muted"><span data-l="en">Our kitchen serves healthy Indian options. The food is nutritious, and it is eaten together, at shared tables, with plenty of conversation.</span><span data-l="gu" lang="gu">અમારું રસોડું આરોગ્યપ્રદ ભારતીય ભોજનના વિકલ્પો પીરસે છે. ભોજન પૌષ્ટિક હોય છે, અને સૌ સાથે મળીને, સહિયારા ટેબલ પર, ઘણી બધી વાતો કરતાં કરતાં જમે છે.</span><span data-l="hi" lang="hi">हमारी रसोई में सेहतमंद भारतीय भोजन के विकल्प परोसे जाते हैं। खाना पौष्टिक होता है, और सब मिलकर, साझा मेज़ों पर, खूब बातचीत के साथ खाते हैं।</span></p>
+      <p class="muted"><span data-l="en">If your parent has dietary needs, tell us. We would rather talk it through before the first day than guess.</span><span data-l="gu" lang="gu">જો તમારા માતા કે પિતાને ખોરાક અંગે કોઈ ખાસ જરૂરિયાત હોય, તો અમને જણાવો. અંદાજ લગાવવા કરતાં પહેલા દિવસ પહેલાં જ તેની વાત કરી લેવી અમને વધુ ગમશે.</span><span data-l="hi" lang="hi">अगर आपके माता या पिता को खाने से जुड़ी कोई ख़ास ज़रूरत है, तो हमें बताइए। अंदाज़ा लगाने के बजाय हम पहले दिन से पहले ही इस पर बात कर लेना पसंद करेंगे।</span></p>
     </div>
     <div class="reveal" style="--d:1">
       <div class="thali" style="margin-inline:auto">
@@ -178,30 +190,52 @@
   <div class="wrap">
     <div class="band-title reveal" style="margin-bottom:0">
       <div>
-        <p class="eyebrow">Who we are</p>
-        <h2 id="people-title">The people <em>behind the door.</em></h2>
+        <p class="eyebrow"><span data-l="en">Who we are</span><span data-l="gu" lang="gu">અમે કોણ છીએ</span><span data-l="hi" lang="hi">हम कौन हैं</span></p>
+        <h2 id="people-title"><span data-l="en">The people <em>behind the door.</em></span><span data-l="gu" lang="gu"><em>દરવાજા પાછળના</em> લોકો.</span><span data-l="hi" lang="hi"><em>दरवाज़े के पीछे के</em> लोग।</span></h2>
       </div>
     </div>
+    <article class="owner-card reveal" aria-labelledby="owner-title">
+      <p class="owner-card__draft"><span data-l="en">Draft for Dr. Patel's review. Every line to confirm before it is shown to anyone.</span><span data-l="gu" lang="gu">Dr. Patel ની સમીક્ષા માટેનો ડ્રાફ્ટ. કોઈને પણ બતાવતાં પહેલાં દરેક લીટીની ખાતરી કરવાની છે.</span><span data-l="hi" lang="hi">Dr. Patel की समीक्षा के लिए ड्राफ़्ट। किसी को भी दिखाने से पहले हर पंक्ति की पुष्टि करनी है।</span></p>
+      <div class="owner-card__in">
+        <div>
+          <p class="eyebrow"><span data-l="en">Started by a family physician</span><span data-l="gu" lang="gu">એક ફેમિલી ડૉક્ટરે શરૂ કરેલું</span><span data-l="hi" lang="hi">एक फ़ैमिली डॉक्टर ने शुरू किया</span></p>
+          <h3 id="owner-title">Dharmesh K. Patel, MD</h3>
+          <p class="owner-card__role"><span data-l="en">Co-owner, Love N Care Senior Center</span><span data-l="gu" lang="gu">સહ-માલિક, Love N Care Senior Center</span><span data-l="hi" lang="hi">सह-मालिक, Love N Care Senior Center</span></p>
+          <p lang="gu" class="owner-card__gu">ધર્મેશ કે. પટેલ, MD &#183; સહ-માલિક</p>
+          <p class="lede" style="margin-top:18px"><span data-l="en">&ldquo;Many elders are well cared for at home and still spend the whole day alone. That is why this center exists.&rdquo;</span><span data-l="gu" lang="gu">&ldquo;ઘણા વડીલોની ઘરે સારી સંભાળ લેવાય છે, છતાં તેઓ આખો દિવસ એકલા વિતાવે છે. એટલે જ આ સેન્ટર છે.&rdquo;</span><span data-l="hi" lang="hi">&ldquo;कई बुज़ुर्गों की घर पर अच्छी देखभाल होती है, फिर भी वे पूरा दिन अकेले बिताते हैं। इसीलिए यह सेंटर है।&rdquo;</span></p>
+          <p class="muted" style="margin-top:10px"><span data-l="en">Draft words, to be replaced with his own.</span><span data-l="gu" lang="gu">ડ્રાફ્ટ શબ્દો, તેમના પોતાના શબ્દોથી બદલવાના છે.</span><span data-l="hi" lang="hi">ड्राफ़्ट शब्द, इनकी जगह उनके अपने शब्द आएँगे।</span></p>
+        </div>
+        <div>
+          <ul class="owner-card__facts">
+            <li><b><span data-l="en">Board certified in family medicine</span><span data-l="gu" lang="gu">ફેમિલી મેડિસિનમાં બોર્ડ સર્ટિફાઇડ</span><span data-l="hi" lang="hi">फ़ैमिली मेडिसिन में बोर्ड सर्टिफ़ाइड</span></b><span>American Board of Family Medicine</span></li>
+            <li><b><span data-l="en">Licensed physician in Illinois</span><span data-l="gu" lang="gu">Illinois માં લાઇસન્સ ધરાવતા ડૉક્ટર</span><span data-l="hi" lang="hi">Illinois में लाइसेंस प्राप्त डॉक्टर</span></b><span><span data-l="en">To confirm</span><span data-l="gu" lang="gu">ખાતરી કરવાની બાકી</span><span data-l="hi" lang="hi">पुष्टि करनी है</span></span></li>
+            <li><b><span data-l="en">Training in the care of older adults</span><span data-l="gu" lang="gu">વડીલોની સંભાળની તાલીમ</span><span data-l="hi" lang="hi">बुज़ुर्गों की देखभाल का प्रशिक्षण</span></b><span><span data-l="en">Details to confirm with him</span><span data-l="gu" lang="gu">વિગતોની તેમની સાથે ખાતરી કરવાની છે</span><span data-l="hi" lang="hi">ब्योरे की उनसे पुष्टि करनी है</span></span></li>
+            <li><b><span data-l="en">Medical degree</span><span data-l="gu" lang="gu">મેડિકલ ડિગ્રી</span><span data-l="hi" lang="hi">मेडिकल डिग्री</span></b><span><span data-l="en">Smt. N.H.L. Municipal Medical College, to confirm</span><span data-l="gu" lang="gu">Smt. N.H.L. Municipal Medical College, ખાતરી કરવાની બાકી</span><span data-l="hi" lang="hi">Smt. N.H.L. Municipal Medical College, पुष्टि करनी है</span></span></li>
+          </ul>
+          <p class="owner-card__note"><span data-l="en">Love N Care is a social adult day program, not a medical clinic. Members keep their own doctors.</span><span data-l="gu" lang="gu">Love N Care એ વડીલો માટેનો સામાજિક ડે પ્રોગ્રામ છે, મેડિકલ ક્લિનિક નથી. સભ્યોના પોતાના ડૉક્ટર એ જ રહે છે.</span><span data-l="hi" lang="hi">Love N Care बुज़ुर्गों के लिए एक सामाजिक डे प्रोग्राम है, मेडिकल क्लिनिक नहीं। सदस्यों के अपने डॉक्टर वही रहते हैं।</span></p>
+        </div>
+      </div>
+    </article>
     <div class="people">
       <article class="people__card reveal">
-        <h3>Leadership</h3>
-        <p class="muted">Love N Care Senior Center is led by</p>
+        <h3><span data-l="en">Leadership</span><span data-l="gu" lang="gu">નેતૃત્વ</span><span data-l="hi" lang="hi">नेतृत्व</span></h3>
+        <p class="muted"><span data-l="en">Love N Care Senior Center is led by</span><span data-l="gu" lang="gu">Love N Care Senior Center નું નેતૃત્વ આ લોકો કરે છે</span><span data-l="hi" lang="hi">Love N Care Senior Center का नेतृत्व ये करते हैं</span></p>
         <ul class="leaders">
           <li>Brijesh Patel</li>
           <li>Dharmesh Patel</li>
         </ul>
       </article>
       <article class="people__card reveal" style="--d:1">
-        <h3>Our affiliation</h3>
-        <p class="muted">We are affiliated with BDCUBE, a non-profit that helps the senior community with health programs, public benefit programs, meal programs, education, immigration, passport renewal and OCI.</p>
+        <h3><span data-l="en">Our affiliation</span><span data-l="gu" lang="gu">અમારું જોડાણ</span><span data-l="hi" lang="hi">हमारा जुड़ाव</span></h3>
+        <p class="muted"><span data-l="en">We are affiliated with BDCUBE, a non-profit that helps the senior community with health programs, public benefit programs, meal programs, education, immigration, passport renewal and OCI.</span><span data-l="gu" lang="gu">અમે BDCUBE સાથે જોડાયેલા છીએ. તે એક બિન-નફાકારક સંસ્થા છે, જે વડીલ સમુદાયને આરોગ્ય કાર્યક્રમો, જાહેર લાભના કાર્યક્રમો, ભોજન કાર્યક્રમો, શિક્ષણ, ઇમિગ્રેશન, પાસપોર્ટ રિન્યુઅલ અને OCI માં મદદ કરે છે.</span><span data-l="hi" lang="hi">हम BDCUBE से जुड़े हैं। यह एक गैर-लाभकारी संस्था है, जो बुज़ुर्ग समुदाय की स्वास्थ्य कार्यक्रमों, सार्वजनिक लाभ के कार्यक्रमों, भोजन कार्यक्रमों, शिक्षा, इमिग्रेशन, पासपोर्ट नवीनीकरण और OCI में मदद करती है।</span></p>
       </article>
       <article class="people__card reveal">
-        <h3>Our team</h3>
-        <p class="muted">Dedicated, caring staff, including licensed nurses to manage medications. You will meet them when you visit.</p>
+        <h3><span data-l="en">Our team</span><span data-l="gu" lang="gu">અમારી ટીમ</span><span data-l="hi" lang="hi">हमारी टीम</span></h3>
+        <p class="muted"><span data-l="en">Dedicated, caring staff, including licensed nurses to manage medications. You will meet them when you visit.</span><span data-l="gu" lang="gu">સમર્પિત અને કાળજી રાખનારો સ્ટાફ, જેમાં દવાઓ સંભાળવા માટે લાઇસન્સ ધરાવતા નર્સો પણ છે. તમે મુલાકાતે આવશો ત્યારે તેમને મળશો.</span><span data-l="hi" lang="hi">समर्पित और ख़याल रखने वाला स्टाफ़, जिसमें दवाओं को सँभालने के लिए लाइसेंस प्राप्त नर्सें भी हैं। जब आप मुलाकात के लिए आएँगे, तब उनसे मिलेंगे।</span></p>
       </article>
       <article class="people__card reveal" style="--d:1;background:var(--marigold-soft)">
-        <h3>Ask us about joining the team</h3>
-        <p>If you would like to work with older adults in a place like this, call us on <a href="tel:+16309849277">(630) 984-9277</a> or leave your details below.</p>
+        <h3><span data-l="en">Ask us about joining the team</span><span data-l="gu" lang="gu">ટીમમાં જોડાવા વિશે અમને પૂછો</span><span data-l="hi" lang="hi">टीम में शामिल होने के बारे में हमसे पूछिए</span></h3>
+        <p><span data-l="en">If you would like to work with older adults in a place like this, call us on <a href="tel:+16309849277">(630) 984-9277</a> or leave your details below.</span><span data-l="gu" lang="gu">જો તમે આવી જગ્યાએ વડીલો સાથે કામ કરવા માગતા હો, તો અમને <a href="tel:+16309849277">(630) 984-9277</a> પર ફોન કરો અથવા નીચે તમારી વિગતો આપો.</span><span data-l="hi" lang="hi">अगर आप ऐसी जगह पर बुज़ुर्गों के साथ काम करना चाहते हैं, तो हमें <a href="tel:+16309849277">(630) 984-9277</a> पर फ़ोन करें या नीचे अपनी जानकारी दें।</span></p>
       </article>
     </div>
   </div>
@@ -210,9 +244,9 @@
 <section class="section" id="contact" aria-labelledby="contact-title">
   <div class="wrap formband__in">
     <div class="formband__aside reveal">
-      <p class="eyebrow">Say hello</p>
-      <h2 id="contact-title">Ask us <em>anything.</em></h2>
-      <p class="lede">About the program, a visit, or working with us.</p>
+      <p class="eyebrow"><span data-l="en">Say hello</span><span data-l="gu" lang="gu">નમસ્તે કહો</span><span data-l="hi" lang="hi">नमस्ते कहिए</span></p>
+      <h2 id="contact-title"><span data-l="en">Ask us <em>anything.</em></span><span data-l="gu" lang="gu">અમને <em>કંઈ પણ પૂછો.</em></span><span data-l="hi" lang="hi">हमसे <em>कुछ भी पूछिए।</em></span></h2>
+      <p class="lede"><span data-l="en">About the program, a visit, or working with us.</span><span data-l="gu" lang="gu">પ્રોગ્રામ વિશે, મુલાકાત વિશે, અથવા અમારી સાથે કામ કરવા વિશે.</span><span data-l="hi" lang="hi">प्रोग्राम के बारे में, मुलाकात के बारे में, या हमारे साथ काम करने के बारे में।</span></p>
       <ul class="contact-list">
         <li><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span><a href="tel:+16309849277">(630) 984-9277</a></span></li>
         <li><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><span><a href="mailto:lovencare64@outlook.com">lovencare64@outlook.com</a></span></li>
@@ -222,22 +256,22 @@
     <div class="reveal" style="--d:1">
       <form class="form" id="f1-contact" data-form="contact" novalidate aria-labelledby="f1-contact-title">
   <div class="form__body">
-    <h3 class="form__title" id="f1-contact-title">Ask us a question</h3>
-    <p class="form__intro">Leave your details and we will call you back.</p>
+    <h3 class="form__title" id="f1-contact-title"><span data-l="en">Ask us a question</span><span data-l="gu" lang="gu">અમને પ્રશ્ન પૂછો</span><span data-l="hi" lang="hi">हमसे सवाल पूछें</span></h3>
+    <p class="form__intro"><span data-l="en">Leave your details and we will call you back.</span><span data-l="gu" lang="gu">તમારી વિગતો આપો, અમે તમને ફોન કરીશું.</span><span data-l="hi" lang="hi">अपना विवरण दीजिए, हम आपको फ़ोन करेंगे।</span></p>
     <div class="field" data-field="name">
-      <label for="f1-contact-name">Your name <span class="req">(required)</span></label>
+      <label for="f1-contact-name"><span data-l="en">Your name</span><span data-l="gu" lang="gu">તમારું નામ</span><span data-l="hi" lang="hi">आपका नाम</span> <span class="req"><span data-l="en">(required)</span><span data-l="gu" lang="gu">(જરૂરી)</span><span data-l="hi" lang="hi">(ज़रूरी)</span></span></label>
       <input id="f1-contact-name" name="name" type="text" autocomplete="name" aria-required="true" aria-describedby="f1-contact-name-err">
       <p class="field__error" id="f1-contact-name-err" hidden></p>
     </div>
     <fieldset class="field field--contact" data-field="contact">
-      <legend>How can we reach you? <span class="req">(phone or email, one is enough)</span></legend>
+      <legend><span data-l="en">How can we reach you?</span><span data-l="gu" lang="gu">અમે તમારો સંપર્ક કેવી રીતે કરીએ?</span><span data-l="hi" lang="hi">हम आपसे कैसे संपर्क करें?</span> <span class="req"><span data-l="en">(phone or email, one is enough)</span><span data-l="gu" lang="gu">(ફોન અથવા ઇમેઇલ, બેમાંથી એક પૂરતું છે)</span><span data-l="hi" lang="hi">(फ़ोन या ईमेल, एक ही काफ़ी है)</span></span></legend>
       <div class="field__pair">
         <div>
-          <label for="f1-contact-phone">Phone</label>
+          <label for="f1-contact-phone"><span data-l="en">Phone</span><span data-l="gu" lang="gu">ફોન</span><span data-l="hi" lang="hi">फ़ोन</span></label>
           <input id="f1-contact-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="f1-contact-contact-err">
         </div>
         <div>
-          <label for="f1-contact-email">Email</label>
+          <label for="f1-contact-email"><span data-l="en">Email</span><span data-l="gu" lang="gu">ઇમેઇલ</span><span data-l="hi" lang="hi">ईमेल</span></label>
           <input id="f1-contact-email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" aria-describedby="f1-contact-contact-err">
         </div>
       </div>
@@ -245,63 +279,63 @@
     </fieldset>
     
     <fieldset class="field field--chips" data-field="who" data-required="true" aria-describedby="f1-contact-who-err">
-      <legend>Who is this for? <span class="req">(required)</span></legend>
+      <legend><span data-l="en">Who is this for?</span><span data-l="gu" lang="gu">આ કોના માટે છે?</span><span data-l="hi" lang="hi">यह किसके लिए है?</span> <span class="req"><span data-l="en">(required)</span><span data-l="gu" lang="gu">(જરૂરી)</span><span data-l="hi" lang="hi">(ज़रूरी)</span></span></legend>
       <div class="chips">
-        <label class="chip"><input type="radio" name="who" value="Myself"><span>Myself</span></label>
-        <label class="chip"><input type="radio" name="who" value="My parent"><span>My parent</span></label>
-        <label class="chip"><input type="radio" name="who" value="Another relative or friend"><span>Another relative or friend</span></label>
-        <label class="chip"><input type="radio" name="who" value="I am a professional helping someone"><span>I am a professional helping someone</span></label>
+        <label class="chip"><input type="radio" name="who" value="Myself"><span><span data-l="en">Myself</span><span data-l="gu" lang="gu">મારા માટે</span><span data-l="hi" lang="hi">मेरे लिए</span></span></label>
+        <label class="chip"><input type="radio" name="who" value="My parent"><span><span data-l="en">My parent</span><span data-l="gu" lang="gu">મારા માતા કે પિતા માટે</span><span data-l="hi" lang="hi">मेरे माता या पिता के लिए</span></span></label>
+        <label class="chip"><input type="radio" name="who" value="Another relative or friend"><span><span data-l="en">Another relative or friend</span><span data-l="gu" lang="gu">બીજા સગા કે મિત્ર માટે</span><span data-l="hi" lang="hi">किसी और रिश्तेदार या दोस्त के लिए</span></span></label>
+        <label class="chip"><input type="radio" name="who" value="I am a professional helping someone"><span><span data-l="en">I am a professional helping someone</span><span data-l="gu" lang="gu">હું વ્યાવસાયિક છું અને કોઈને મદદ કરું છું</span><span data-l="hi" lang="hi">पेशेवर के तौर पर किसी की मदद के लिए</span></span></label>
       </div>
       <p class="field__error" id="f1-contact-who-err" hidden></p>
     </fieldset>
     
     
     <fieldset class="field field--chips" data-field="language" aria-describedby="f1-contact-language-err">
-      <legend>Preferred language</legend>
+      <legend><span data-l="en">Preferred language</span><span data-l="gu" lang="gu">કઈ ભાષામાં વાત કરવી ગમશે?</span><span data-l="hi" lang="hi">किस भाषा में बात करना पसंद करेंगे?</span></legend>
       <div class="chips">
         <label class="chip"><input type="radio" name="language" value="English" checked><span>English</span></label>
         <label class="chip"><input type="radio" name="language" value="Gujarati"><span lang="gu">ગુજરાતી</span></label>
         <label class="chip"><input type="radio" name="language" value="Hindi"><span lang="hi">हिन्दी</span></label>
-        <label class="chip"><input type="radio" name="language" value="Other"><span>Other</span></label>
+        <label class="chip"><input type="radio" name="language" value="Other"><span><span data-l="en">Other</span><span data-l="gu" lang="gu">બીજી</span><span data-l="hi" lang="hi">अन्य</span></span></label>
       </div>
       <p class="field__error" id="f1-contact-language-err" hidden></p>
     </fieldset>
     
     <fieldset class="field field--chips" data-field="time" aria-describedby="f1-contact-time-err">
-      <legend>Best time to call</legend>
+      <legend><span data-l="en">Best time to call</span><span data-l="gu" lang="gu">ફોન કરવાનો સારો સમય</span><span data-l="hi" lang="hi">फ़ोन करने का अच्छा समय</span></legend>
       <div class="chips">
-        <label class="chip"><input type="radio" name="time" value="Morning"><span>Morning</span></label>
-        <label class="chip"><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
-        <label class="chip"><input type="radio" name="time" value="Any" checked><span>Any time</span></label>
+        <label class="chip"><input type="radio" name="time" value="Morning"><span><span data-l="en">Morning</span><span data-l="gu" lang="gu">સવારે</span><span data-l="hi" lang="hi">सुबह</span></span></label>
+        <label class="chip"><input type="radio" name="time" value="Afternoon"><span><span data-l="en">Afternoon</span><span data-l="gu" lang="gu">બપોરે</span><span data-l="hi" lang="hi">दोपहर</span></span></label>
+        <label class="chip"><input type="radio" name="time" value="Any" checked><span><span data-l="en">Any time</span><span data-l="gu" lang="gu">ગમે ત્યારે</span><span data-l="hi" lang="hi">कभी भी</span></span></label>
       </div>
       <p class="field__error" id="f1-contact-time-err" hidden></p>
     </fieldset>
     <div class="field" data-field="message">
-      <label for="f1-contact-msg">Anything you would like us to know <span class="req">(optional)</span></label>
+      <label for="f1-contact-msg"><span data-l="en">Anything you would like us to know</span><span data-l="gu" lang="gu">બીજું કંઈ જણાવવું છે?</span><span data-l="hi" lang="hi">कुछ और बताना चाहेंगे?</span> <span class="req"><span data-l="en">(optional)</span><span data-l="gu" lang="gu">(મરજિયાત)</span><span data-l="hi" lang="hi">(वैकल्पिक)</span></span></label>
       <textarea id="f1-contact-msg" name="message" rows="3" maxlength="500" aria-describedby="f1-contact-msg-note"></textarea>
-      <p class="field__note" id="f1-contact-msg-note">Please do not include health, diagnosis or insurance details here. We will talk in person.</p>
+      <p class="field__note" id="f1-contact-msg-note"><span data-l="en">Please do not include health, diagnosis or insurance details here. We will talk in person.</span><span data-l="gu" lang="gu">કૃપા કરીને અહીં તબિયત, નિદાન કે વીમાની વિગતો ન લખશો. આપણે રૂબરૂ વાત કરીશું.</span><span data-l="hi" lang="hi">कृपया यहाँ सेहत, बीमारी या बीमा की जानकारी न लिखें। हम मिलकर बात करेंगे।</span></p>
     </div>
     <p class="form__status" role="status" aria-live="polite"></p>
-    <button type="submit" class="btn btn--primary form__submit"><span class="form__submit-label">Send my question</span></button>
-    <p class="form__fine">Preview only. Nothing you type here is sent or stored.</p>
+    <button type="submit" class="btn btn--primary form__submit"><span class="form__submit-label"><span data-l="en">Send my question</span><span data-l="gu" lang="gu">મારો પ્રશ્ન મોકલો</span><span data-l="hi" lang="hi">मेरा सवाल भेजें</span></span></button>
+    <p class="form__fine"><span data-l="en">Preview only. Nothing you type here is sent or stored.</span><span data-l="gu" lang="gu">ફક્ત પ્રિવ્યૂ. તમે અહીં જે લખો છો તે ક્યાંય મોકલાતું કે સચવાતું નથી.</span><span data-l="hi" lang="hi">केवल प्रीव्यू। यहाँ आप जो लिखते हैं वह न कहीं भेजा जाता है, न सहेजा जाता है।</span></p>
   </div>
   <div class="form__done" hidden tabindex="-1">
-    <p class="form__done-flag"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 2 1 21h22L12 2Zm0 6.5 1 7h-2l1-7Zm0 9.3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6Z" fill="currentColor"/></svg> Preview only. Nothing was sent.</p>
-    <p class="form__done-lead">On the live website, this is what you would see:</p>
+    <p class="form__done-flag"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 2 1 21h22L12 2Zm0 6.5 1 7h-2l1-7Zm0 9.3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6Z" fill="currentColor"/></svg> <span data-l="en">Preview only. Nothing was sent.</span><span data-l="gu" lang="gu">ફક્ત પ્રિવ્યૂ. કંઈ મોકલવામાં આવ્યું નથી.</span><span data-l="hi" lang="hi">केवल प्रीव्यू। कुछ भी भेजा नहीं गया।</span></p>
+    <p class="form__done-lead"><span data-l="en">On the live website, this is what you would see:</span><span data-l="gu" lang="gu">સાચી વેબસાઇટ પર તમને આ સંદેશ દેખાશે:</span><span data-l="hi" lang="hi">असली वेबसाइट पर आपको यह संदेश दिखेगा:</span></p>
     <div class="form__done-card">
       <svg class="form__done-tick" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="3"/><path d="m14 25 7 7 14-15" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <p class="form__done-thanks">Thank you, <span data-first-name>friend</span>.</p>
-      <p>We will call you back. If it is urgent, please call <a href="tel:+16309849277">(630) 984-9277</a>.</p>
+      <p class="form__done-thanks"><span data-l="en">Thank you, <span data-first-name>friend</span>.</span><span data-l="gu" lang="gu">આભાર, <span data-first-name>મિત્ર</span>.</span><span data-l="hi" lang="hi">धन्यवाद, <span data-first-name>मित्र</span>।</span></p>
+      <p><span data-l="en">We will call you back. If it is urgent, please call <a href="tel:+16309849277">(630) 984-9277</a>.</span><span data-l="gu" lang="gu">અમે તમને ફોન કરીશું. તાત્કાલિક હોય તો <a href="tel:+16309849277">(630) 984-9277</a> પર ફોન કરો.</span><span data-l="hi" lang="hi">हम आपको फ़ोन करेंगे। ज़रूरी हो तो <a href="tel:+16309849277">(630) 984-9277</a> पर फ़ोन करें।</span></p>
     </div>
-    <button type="button" class="btn btn--ghost form__again">Send another</button>
+    <button type="button" class="btn btn--ghost form__again"><span data-l="en">Send another</span><span data-l="gu" lang="gu">બીજું મોકલો</span><span data-l="hi" lang="hi">एक और भेजें</span></button>
   </div>
 </form>
     </div>
   </div>
   <div class="wrap" style="margin-top:clamp(56px,8vw,96px)">
     <div class="fair" id="fairness">
-      <h2>Non-discrimination statement</h2>
-      <p>In accordance with federal civil rights law and U.S. Department of Agriculture civil rights regulations and policies, this institution is prohibited from discriminating on the basis of race, color, national origin, sex, disability, age, or reprisal or retaliation for prior civil rights activity.</p>
+      <h2><span data-l="en">Non-discrimination statement</span><span data-l="gu" lang="gu">ભેદભાવ ન કરવા અંગેનું નિવેદન</span><span data-l="hi" lang="hi">भेदभाव न करने का वक्तव्य</span></h2>
+      <p><span data-l="en">In accordance with federal civil rights law and U.S. Department of Agriculture civil rights regulations and policies, this institution is prohibited from discriminating on the basis of race, color, national origin, sex, disability, age, or reprisal or retaliation for prior civil rights activity.</span><span data-l="gu" lang="gu">સંઘીય નાગરિક અધિકાર કાયદા અને U.S. Department of Agriculture ના નાગરિક અધિકાર નિયમો અને નીતિઓ અનુસાર, આ સંસ્થાને જાતિ, રંગ, રાષ્ટ્રીય મૂળ, લિંગ, વિકલાંગતા, ઉંમરના આધારે ભેદભાવ કરવાની, અથવા નાગરિક અધિકાર સંબંધિત અગાઉની પ્રવૃત્તિ બદલ બદલો લેવાની કે પ્રતિશોધની કાર્યવાહી કરવાની મનાઈ છે.</span><span data-l="hi" lang="hi">संघीय नागरिक अधिकार कानून और U.S. Department of Agriculture के नागरिक अधिकार नियमों और नीतियों के अनुसार, इस संस्था को नस्ल, रंग, राष्ट्रीय मूल, लिंग, विकलांगता, आयु के आधार पर भेदभाव करने, या नागरिक अधिकारों से जुड़ी किसी पिछली गतिविधि के कारण बदला लेने या प्रतिशोध की कार्रवाई करने की मनाही है।</span></p>
     </div>
   </div>
 </section>
@@ -312,50 +346,50 @@
     <div class="footer__brand">
       <a class="footer__badge" href="index.html" aria-label="Love N Care Senior Center, home page"><img src="assets/brand/lovencare-logo-500.png" width="120" height="120" alt="" loading="lazy"></a>
       <p class="footer__name">Love N Care Senior Center</p>
-      <p class="footer__tag">Embracing the Golden Years</p>
-      <p class="footer__home"><span lang="gu">ઘરથી દૂર એક ઘર</span><br>A home away from home</p>
+      <p class="footer__tag"><span data-l="en">Embracing the Golden Years</span><span data-l="gu" lang="gu">સોનેરી વર્ષોને સ્નેહથી વધાવીએ</span><span data-l="hi" lang="hi">सुनहरे वर्षों को स्नेह से अपनाएँ</span></p>
+      <p class="footer__home"><span lang="gu">ઘરથી દૂર એક ઘર</span><br><span data-l="en">A home away from home</span><span data-l="gu" lang="gu">ઘર જેવી હૂંફ, ઘરથી થોડે દૂર</span><span data-l="hi" lang="hi">घर से दूर एक घर</span></p>
     </div>
     <div class="footer__col">
-      <h2 class="footer__h">Find us</h2>
+      <h2 class="footer__h"><span data-l="en">Find us</span><span data-l="gu" lang="gu">અમને મળો</span><span data-l="hi" lang="hi">हमारा पता</span></h2>
       <address>
         6400 Woodward Ave, Suite A<br>Downers Grove, IL 60516
       </address>
-      <p>Monday to Friday, 9:00 am to 5:00 pm<br>Closed Saturday and Sunday</p>
+      <p><span data-l="en">Monday to Friday, 9:00 am to 5:00 pm</span><span data-l="gu" lang="gu">સોમવારથી શુક્રવાર, સવારે 9:00 થી સાંજે 5:00</span><span data-l="hi" lang="hi">सोमवार से शुक्रवार, सुबह 9:00 से शाम 5:00</span><br><span data-l="en">Closed Saturday and Sunday</span><span data-l="gu" lang="gu">શનિવાર અને રવિવારે બંધ</span><span data-l="hi" lang="hi">शनिवार और रविवार को बंद</span></p>
       <p><a href="tel:+16309849277">(630) 984-9277</a><br><a href="mailto:lovencare64@outlook.com">lovencare64@outlook.com</a></p>
-      <p><a href="https://www.google.com/maps/dir/?api=1&destination=6400+Woodward+Ave+Suite+A%2C+Downers+Grove%2C+IL+60516" target="_blank" rel="noopener">Get directions<span class="vh"> (opens Google Maps in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&destination=6400+Woodward+Ave+Suite+A%2C+Downers+Grove%2C+IL+60516" target="_blank" rel="noopener"><span data-l="en">Get directions</span><span data-l="gu" lang="gu">રસ્તો જુઓ</span><span data-l="hi" lang="hi">रास्ता देखें</span><span class="vh"> (opens Google Maps in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></p>
     </div>
     <nav class="footer__col" aria-label="All pages">
-      <h2 class="footer__h">All pages</h2>
+      <h2 class="footer__h"><span data-l="en">All pages</span><span data-l="gu" lang="gu">બધાં પાનાં</span><span data-l="hi" lang="hi">सभी पृष्ठ</span></h2>
       <ul class="footer__links">
-<li><a href="index.html">Home</a></li>
-<li><a href="our-day.html">Our day</a></li>
-<li><a href="getting-started.html">What to expect</a></li>
-<li><a href="about.html" aria-current="page">About</a></li>
-<li><a href="gallery.html">Photos</a></li>
-<li><a href="locations.html">Locations</a></li>
-<li><a href="questions.html">Questions and contact</a></li>
-        <li><a href="visit.html">Come for chai: arrange a visit</a></li>
+<li><a href="index.html"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="our-day.html"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="getting-started.html"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="about.html" aria-current="page"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="gallery.html"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="locations.html"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="questions.html"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
+        <li><a href="visit.html"><span data-l="en">Come for chai: arrange a visit</span><span data-l="gu" lang="gu">ચા પીવા આવો: મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">चाय पर आइए: मुलाकात तय करें</span></a></li>
       </ul>
     </nav>
     <div class="footer__col">
-      <h2 class="footer__h">See our days</h2>
+      <h2 class="footer__h"><span data-l="en">See our days</span><span data-l="gu" lang="gu">અમારા દિવસો જુઓ</span><span data-l="hi" lang="hi">हमारे दिन देखें</span></h2>
       <ul class="footer__links">
         <li><a href="https://www.facebook.com/lovencareseniorcenter" target="_blank" rel="noopener">Facebook<span class="vh"> (opens in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></li>
         <li><a href="https://www.instagram.com/lovencareseniorcenter/" target="_blank" rel="noopener">Instagram<span class="vh"> (opens in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></li>
-        <li><a href="gallery.html">Photos and videos</a></li>
+        <li><a href="gallery.html"><span data-l="en">Photos and videos</span><span data-l="gu" lang="gu">ફોટા અને વીડિયો</span><span data-l="hi" lang="hi">तस्वीरें और वीडियो</span></a></li>
       </ul>
-      <button type="button" class="motion-toggle motion-toggle--footer" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button type="button" class="motion-toggle motion-toggle--footer" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
     </div>
   </div>
   <div class="wrap footer__base"><div>
-    <p class="footer__bye"><span lang="gu">આવજો</span> <span>Come again</span></p>
-    <p class="footer__legal">Love N Care Senior Center is an adult day center. Members go home each evening. <a href="about.html#fairness">Non-discrimination statement</a></p>
+    <p class="footer__bye"><span lang="gu">આવજો</span> <span><span data-l="en">Come again</span><span data-l="gu" lang="gu">ફરી પધારજો</span><span data-l="hi" lang="hi">फिर आइएगा</span></span></p>
+    <p class="footer__legal"><span data-l="en">Love N Care Senior Center is an adult day center. Members go home each evening.</span><span data-l="gu" lang="gu">Love N Care Senior Center વડીલો માટેનું ડે સેન્ટર છે. સભ્યો દરરોજ સાંજે ઘરે જાય છે.</span><span data-l="hi" lang="hi">Love N Care Senior Center बुज़ुर्गों के लिए एक डे सेंटर है। सदस्य हर शाम घर लौटते हैं।</span> <a href="about.html#fairness"><span data-l="en">Non-discrimination statement</span><span data-l="gu" lang="gu">ભેદભાવ વિનાની સેવાનું નિવેદન</span><span data-l="hi" lang="hi">भेदभाव रहित सेवा का वक्तव्य</span></a></p>
   </div></div>
 </footer>
 
 <div class="bottombar" role="group" aria-label="Quick actions">
-  <a class="bottombar__btn bottombar__btn--call" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call</a>
-  <a class="bottombar__btn bottombar__btn--visit" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg>Arrange a visit</a>
+  <a class="bottombar__btn bottombar__btn--call" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call</span><span data-l="gu" lang="gu">ફોન કરો</span><span data-l="hi" lang="hi">फ़ोन करें</span></a>
+  <a class="bottombar__btn bottombar__btn--visit" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
 </div>
 
 <div class="toast" role="status" aria-live="polite"></div>

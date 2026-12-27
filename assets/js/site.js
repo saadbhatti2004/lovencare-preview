@@ -1,7 +1,8 @@
 /*
  * Love N Care Senior Center, website concept
  * Vanilla JavaScript, no dependencies, no network requests, nothing stored
- * except two display preferences for the current tab (text size, motion).
+ * except display preferences: text size and motion for the current tab,
+ * and the chosen language (English, Gujarati or Hindi) for this browser.
  *
  * Demo hooks for presenting and for screenshots:
  *   ?static=1            show everything without animation
@@ -9,7 +10,7 @@
  *   ?demo=invalid        submit the first form with unusable contact details
  *   ?demo=success        fill the first form with sample details and submit
  *   &form=2              choose another form on the page for the demo
- *   ?lang=gu             (visit.html) start in Gujarati
+ *   ?lang=en|gu|hi       start in English, Gujarati or Hindi (any page)
  *   ?photo=3             (gallery.html) open the lightbox on a photo
  *   #menu                open the mobile menu
  */
@@ -27,7 +28,9 @@
     set: function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) { /* private mode */ } }
   };
   function motionAllowed() { return !isStatic && !reduceMotion && !root.classList.contains('motion-off'); }
-  function copyLang() { return root.getAttribute('data-copy') === 'gu' ? 'gu' : 'en'; }
+  function copyLang() { var l = root.getAttribute('data-copy'); return l === 'gu' || l === 'hi' ? l : 'en'; }
+  function tri(en, gu, hi) { return '<span data-l="en">' + en + '</span><span data-l="gu" lang="gu">' + gu + '</span><span data-l="hi" lang="hi">' + hi + '</span>'; }
+  function pick(en, gu, hi) { var l = copyLang(); return l === 'gu' ? gu : l === 'hi' ? hi : en; }
 
   /* ---------- photos below the fold load lazily; load them all at once for print and for static captures ---------- */
   function loadAllImages() {
@@ -61,14 +64,13 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = a.getAttribute('href');
-    var gu = copyLang() === 'gu';
     var msg = null;
-    if (/^tel:/i.test(href)) msg = gu ? 'સાચી વેબસાઇટ પર અહીંથી <b>(630) 984-9277</b> પર ફોન લાગશે.' : 'on the live site this would call <b>(630) 984-9277</b>.';
-    else if (/^mailto:/i.test(href)) msg = 'on the live site this would open an email to <b>' + href.replace(/^mailto:/i, '').split('?')[0] + '</b>.';
-    else if (/^sms:/i.test(href) || /wa\.me|whatsapp/i.test(href)) msg = 'on the live site this would start a message to the center.';
+    if (/^tel:/i.test(href)) msg = pick('on the live site this would call <b>(630) 984-9277</b>.', 'સાચી વેબસાઇટ પર અહીંથી <b>(630) 984-9277</b> પર ફોન લાગશે.', 'असली वेबसाइट पर यहाँ से <b>(630) 984-9277</b> पर फ़ोन लगेगा।');
+    else if (/^mailto:/i.test(href)) { var to = '<b>' + href.replace(/^mailto:/i, '').split('?')[0] + '</b>'; msg = pick('on the live site this would open an email to ' + to + '.', 'સાચી વેબસાઇટ પર અહીંથી ' + to + ' ને ઇમેઇલ ખૂલશે.', 'असली वेबसाइट पर यहाँ से ' + to + ' को ईमेल खुलेगा।'); }
+    else if (/^sms:/i.test(href) || /wa\.me|whatsapp/i.test(href)) msg = pick('on the live site this would start a message to the center.', 'સાચી વેબસાઇટ પર અહીંથી સેન્ટરને સંદેશ શરૂ થશે.', 'असली वेबसाइट पर यहाँ से सेंटर को संदेश शुरू होगा।');
     if (msg) {
       e.preventDefault();
-      toast('<b>' + (gu ? 'ફક્ત પ્રિવ્યૂ:' : 'Preview only:') + '</b> ' + msg);
+      toast('<b>' + pick('Preview only:', 'ફક્ત પ્રિવ્યૂ:', 'केवल प्रीव्यू:') + '</b> ' + msg);
     }
   });
 
@@ -90,7 +92,7 @@
     if (!heroVideo || !heroPause) return;
     var playing = !heroVideo.paused;
     heroPause.setAttribute('aria-pressed', String(!playing));
-    heroPause.innerHTML = '<svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-' + (playing ? 'pause' : 'play') + '"/></svg><span>' + (playing ? 'Pause film' : 'Play film') + '</span>';
+    heroPause.innerHTML = '<svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-' + (playing ? 'pause' : 'play') + '"/></svg><span>' + (playing ? tri('Pause film', 'ફિલ્મ રોકો', 'फ़िल्म रोकें') : tri('Play film', 'ફિલ્મ ચલાવો', 'फ़िल्म चलाएँ')) + '</span>';
   }
   function playHero() {
     if (!heroVideo) return;
@@ -101,7 +103,7 @@
     root.classList.toggle('motion-off', off);
     $$('[data-motion-toggle]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(off));
-      b.textContent = off ? 'Play motion' : 'Pause motion';
+      b.innerHTML = off ? tri('Play motion', 'હલનચલન ચાલુ કરો', 'हलचल चालू करें') : tri('Pause motion', 'હલનચલન રોકો', 'हलचल रोकें');
     });
     store.set('lnc-motion', off ? 'off' : 'on');
     if (heroVideo) { if (off) heroVideo.pause(); else if (!reduceMotion && !isStatic) playHero(); }
@@ -257,7 +259,7 @@
     var btn = doc.createElement('button');
     btn.type = 'button';
     btn.className = 'clip__play';
-    btn.innerHTML = '<span><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-play"/></svg><span data-l="en">Play with sound</span><span data-l="gu" lang="gu">અવાજ સાથે જુઓ</span></span><span class="vh">: ' + (v.getAttribute('aria-label') || 'video') + '</span>';
+    btn.innerHTML = '<span><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-play"/></svg>' + tri('Play with sound', 'અવાજ સાથે જુઓ', 'आवाज़ के साथ देखें') + '</span><span class="vh">: ' + (v.getAttribute('aria-label') || 'video') + '</span>';
     v.removeAttribute('controls');
     frame.appendChild(btn);
     btn.addEventListener('click', function () {
@@ -282,7 +284,7 @@
     lb.innerHTML =
       '<div class="lightbox__in">' +
       '<div class="lightbox__top"><p class="lightbox__count" aria-live="polite"></p>' +
-      '<button type="button" class="lightbox__btn lightbox__close"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Close</span></button></div>' +
+      '<button type="button" class="lightbox__btn lightbox__close"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>' + tri('Close', 'બંધ કરો', 'बंद करें') + '</span></button></div>' +
       '<div class="lightbox__stage"><img alt=""></div>' +
       '<div class="lightbox__bottom">' +
       '<button type="button" class="lightbox__btn lightbox__prev"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg><span class="vh">Previous photo</span></button>' +
@@ -302,7 +304,7 @@
       lbImg.src = src.getAttribute('data-full') || im.currentSrc || im.src;
       lbImg.alt = im.alt;
       lbCap.textContent = im.alt;
-      lbCount.textContent = 'Photo ' + (current + 1) + ' of ' + shots.length;
+      lbCount.textContent = pick('Photo ' + (current + 1) + ' of ' + shots.length, 'ફોટો ' + (current + 1) + ' / ' + shots.length, 'तस्वीर ' + (current + 1) + ' / ' + shots.length);
     };
     var openLb = function (i) {
       opener = shots[i];
@@ -334,18 +336,23 @@
     if (params.get('photo')) openLb(Math.max(0, Math.min(shots.length - 1, parseInt(params.get('photo'), 10) - 1 || 0)));
   }
 
-  /* ---------- language switch on the campaign page ---------- */
+  /* ---------- language switch: English, Gujarati, Hindi (every page) ---------- */
   var langBtns = $$('.langswitch__btn');
-  function setCopy(lang) {
-    if (lang === 'gu') root.setAttribute('data-copy', 'gu'); else root.removeAttribute('data-copy');
-    root.setAttribute('lang', lang === 'gu' ? 'gu' : 'en');
+  function setCopy(lang, remember) {
+    if (lang !== 'gu' && lang !== 'hi') lang = 'en';
+    if (lang === 'en') root.removeAttribute('data-copy'); else root.setAttribute('data-copy', lang);
+    root.setAttribute('lang', lang);
     langBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-copy-lang') === lang)); });
-    $$('.form').forEach(function (f) { if (f._revalidate) f._revalidate(); });
+    if (remember) { try { localStorage.setItem('lnc-lang', lang); } catch (e) { /* private mode */ } }
+    $$('.form').forEach(function (f) {
+      if (f._revalidate) f._revalidate();
+      var want = lang === 'gu' ? 'Gujarati' : lang === 'hi' ? 'Hindi' : 'English';
+      var r = $('input[name="language"][value="' + want + '"]', f);
+      if (r && !f._langTouched) r.checked = true;
+    });
   }
-  if (langBtns.length) {
-    langBtns.forEach(function (b) { b.addEventListener('click', function () { setCopy(b.getAttribute('data-copy-lang')); }); });
-    if (copyLang() === 'gu') setCopy('gu');
-  }
+  $$('input[name="language"]').forEach(function (r) { r.addEventListener('change', function () { r.form._langTouched = true; }); });
+  langBtns.forEach(function (b) { b.addEventListener('click', function () { setCopy(b.getAttribute('data-copy-lang'), true); }); });
 
   /* ---------- inquiry forms: validated here, never sent anywhere ---------- */
   var MSG = {
@@ -370,6 +377,17 @@
       summary1: 'ઉપરની 1 વિગત ફરી તપાસો.',
       summaryN: function (n) { return 'ઉપરની ' + n + ' વિગતો ફરી તપાસો.'; },
       sending: 'મોકલી રહ્યા છીએ'
+    },
+    hi: {
+      name: 'कृपया अपना नाम लिखें।',
+      contact: 'फ़ोन नंबर या ईमेल, दोनों में से एक दीजिए ताकि हम जवाब दे सकें।',
+      phone: 'फ़ोन नंबर अधूरा लग रहा है। एरिया कोड के साथ लिखें, जैसे 630 555 0123।',
+      email: 'ईमेल पता अधूरा लग रहा है। यह name@example.com जैसा होना चाहिए।',
+      who: 'कृपया चुनें कि यह किसके लिए है।',
+      location: 'कृपया स्थान चुनें।',
+      summary1: 'ऊपर की 1 जानकारी फिर से देखें।',
+      summaryN: function (n) { return 'ऊपर की ' + n + ' जानकारियाँ फिर से देखें।'; },
+      sending: 'भेज रहे हैं'
     }
   };
   var forms = $$('form.form');
@@ -460,6 +478,8 @@
       name.focus();
     });
   });
+
+  setCopy(copyLang(), false);
 
   /* ---------- demo hooks ---------- */
   var demo = params.get('demo');

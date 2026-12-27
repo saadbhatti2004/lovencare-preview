@@ -8,7 +8,7 @@
 <meta name="description" content="Photos and short videos from Love N Care Senior Center in Downers Grove: friends, festivals, crafts, outings and lunch together.">
 <link rel="icon" type="image/png" href="assets/brand/lovencare-logo-500.png">
 <link rel="stylesheet" href="assets/css/site.css">
-<script>(function(d){var c=' js',q=location.search;try{if(sessionStorage.getItem('lnc-text')==='large')c+=' text-large';if(sessionStorage.getItem('lnc-motion')==='off')c+=' motion-off'}catch(e){}if(/[?&]static=1/.test(q))c+=' static';d.documentElement.className+=c})(document)</script>
+<script>(function(d){var c=' js',q=location.search,h=d.documentElement,l=null,m=/[?&]lang=(en|gu|hi)\b/.exec(q);try{if(sessionStorage.getItem('lnc-text')==='large')c+=' text-large';if(sessionStorage.getItem('lnc-motion')==='off')c+=' motion-off'}catch(e){}try{l=localStorage.getItem('lnc-lang')}catch(e){}if(m)l=m[1];if(!l){var n=(navigator.language||'').slice(0,2).toLowerCase();if(n==='gu'||n==='hi')l=n}if(l==='gu'||l==='hi'){h.setAttribute('data-copy',l);h.setAttribute('lang',l)}if(/[?&]static=1/.test(q))c+=' static';h.className+=c})(document)</script>
 </head>
 <body class="">
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs>
@@ -29,23 +29,29 @@
 <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6.500L21 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
-<a class="skip" href="#main">Skip to main content</a>
+<a class="skip" href="#main"><span data-l="en">Skip to main content</span><span data-l="gu" lang="gu">મુખ્ય વિગત પર જાઓ</span><span data-l="hi" lang="hi">मुख्य सामग्री पर जाएँ</span></a>
 <aside class="preview" aria-label="About this preview">
-  <p><strong>Private concept preview</strong> prepared for Love N Care Senior Center. Not the live website. Forms and calls are simulated.</p>
+  <p><span data-l="en"><strong>Private concept preview</strong> prepared for Love N Care Senior Center. Not the live website. Forms and calls are simulated.</span><span data-l="gu" lang="gu"><strong>ખાનગી કન્સેપ્ટ પ્રિવ્યૂ</strong>, Love N Care Senior Center માટે તૈયાર કરેલું. આ સાચી વેબસાઇટ નથી. ફોર્મ અને ફોન ફક્ત નમૂના માટે છે.</span><span data-l="hi" lang="hi"><strong>निजी कॉन्सेप्ट प्रीव्यू</strong>, Love N Care Senior Center के लिए तैयार किया गया। यह असली वेबसाइट नहीं है। फ़ॉर्म और फ़ोन केवल नमूने के लिए हैं।</span></p>
 </aside>
 
 <div class="util">
   <div class="wrap util__in">
-    <p class="util__hello"><span lang="gu">ભલે પધાર્યા</span><span class="util__hello-en">Welcome</span></p>
+    <p class="util__hello"><span lang="gu">ભલે પધાર્યા</span><span class="util__hello-en"><span data-l="en">Welcome</span><span data-l="gu" lang="gu">સ્વાગત છે</span><span data-l="hi" lang="hi">स्वागत है</span></span></p>
     <div class="util__tools">
+      <div class="langswitch" role="group" aria-label="Language / ભાષા / भाषा">
+  <button type="button" class="langswitch__btn" data-copy-lang="en" aria-pressed="true" lang="en">English</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="gu" aria-pressed="false" lang="gu">ગુજરાતી</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+</div>
+
       <div class="textsize" role="group" aria-label="Text size">
-        <span class="textsize__label" aria-hidden="true">Text size</span>
-        <button type="button" class="textsize__btn" data-text="normal" aria-pressed="true"><span aria-hidden="true">A</span><span class="vh">Standard text size</span></button>
-        <button type="button" class="textsize__btn textsize__btn--lg" data-text="large" aria-pressed="false"><span aria-hidden="true">A+</span><span class="vh">Larger text size</span></button>
+        <span class="textsize__label" aria-hidden="true"><span data-l="en">Text size</span><span data-l="gu" lang="gu">અક્ષરનું કદ</span><span data-l="hi" lang="hi">अक्षर का आकार</span></span>
+        <button type="button" class="textsize__btn" data-text="normal" aria-pressed="true"><span aria-hidden="true">A</span><span class="vh"><span data-l="en">Standard text size</span><span data-l="gu" lang="gu">સામાન્ય અક્ષર</span><span data-l="hi" lang="hi">सामान्य अक्षर</span></span></button>
+        <button type="button" class="textsize__btn textsize__btn--lg" data-text="large" aria-pressed="false"><span aria-hidden="true">A+</span><span class="vh"><span data-l="en">Larger text size</span><span data-l="gu" lang="gu">મોટા અક્ષર</span><span data-l="hi" lang="hi">बड़े अक्षर</span></span></button>
       </div>
-      <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false">Pause motion</button>
-      <span class="util__hours">Monday to Friday, 9 am to 5 pm</span>
-      <a class="util__call" href="tel:+16309849277"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call (630) 984-9277</a>
+      <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
+      <span class="util__hours"><span data-l="en">Monday to Friday, 9 am to 5 pm</span><span data-l="gu" lang="gu">સોમથી શુક્ર, સવારે 9 થી સાંજે 5</span><span data-l="hi" lang="hi">सोम से शुक्र, सुबह 9 से शाम 5</span></span>
+      <a class="util__call" href="tel:+16309849277"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call (630) 984-9277</span><span data-l="gu" lang="gu">(630) 984-9277 પર ફોન કરો</span><span data-l="hi" lang="hi">(630) 984-9277 पर फ़ोन करें</span></a>
     </div>
   </div>
 </div>
@@ -57,42 +63,48 @@
     </a>
     <nav class="nav" aria-label="Main">
       <ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="our-day.html">Our day</a></li>
-<li><a href="getting-started.html">What to expect</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="gallery.html" aria-current="page">Photos</a></li>
-<li><a href="locations.html">Locations</a></li>
-<li><a href="questions.html">Questions and contact</a></li>
+<li><a href="index.html"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="our-day.html"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="getting-started.html"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="about.html"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="gallery.html" aria-current="page"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="locations.html"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="questions.html"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
       </ul>
     </nav>
-    <a class="btn btn--primary bar__cta" href="questions.html#visit">Arrange a visit</a>
-    <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span>Menu</span></button>
+    <a class="btn btn--primary bar__cta" href="questions.html#visit"><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
+    <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span><span data-l="en">Menu</span><span data-l="gu" lang="gu">મેનુ</span><span data-l="hi" lang="hi">मेनू</span></span></button>
   </div>
 </header>
 <dialog class="menu" id="menu" aria-labelledby="menu-title">
   <div class="menu__in">
     <div class="menu__top">
-      <p class="menu__title" id="menu-title"><span lang="gu">ભલે પધાર્યા</span> <span>Welcome</span></p>
-      <button type="button" class="menu__close" data-menu-close><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Close</span></button>
+      <p class="menu__title" id="menu-title"><span lang="gu">ભલે પધાર્યા</span> <span><span data-l="en">Welcome</span><span data-l="gu" lang="gu">સ્વાગત છે</span><span data-l="hi" lang="hi">स्वागत है</span></span></p>
+      <button type="button" class="menu__close" data-menu-close><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span><span data-l="en">Close</span><span data-l="gu" lang="gu">બંધ કરો</span><span data-l="hi" lang="hi">बंद करें</span></span></button>
     </div>
+    <div class="menu__lang"><div class="langswitch" role="group" aria-label="Language / ભાષા / भाषा">
+  <button type="button" class="langswitch__btn" data-copy-lang="en" aria-pressed="true" lang="en">English</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="gu" aria-pressed="false" lang="gu">ગુજરાતી</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+</div>
+</div>
     <nav aria-label="Main, mobile">
       <ul class="menu__list">
-<li><a href="index.html" class="menu__link">Home</a></li>
-<li><a href="our-day.html" class="menu__link">Our day</a></li>
-<li><a href="getting-started.html" class="menu__link">What to expect</a></li>
-<li><a href="about.html" class="menu__link">About</a></li>
-<li><a href="gallery.html" aria-current="page" class="menu__link">Photos</a></li>
-<li><a href="locations.html" class="menu__link">Locations</a></li>
-<li><a href="questions.html" class="menu__link">Questions and contact</a></li>
+<li><a href="index.html" class="menu__link"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="our-day.html" class="menu__link"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="getting-started.html" class="menu__link"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="about.html" class="menu__link"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="gallery.html" aria-current="page" class="menu__link"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="locations.html" class="menu__link"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="questions.html" class="menu__link"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
       </ul>
     </nav>
     <div class="menu__actions">
-      <a class="btn btn--primary" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg>Arrange a visit</a>
-      <a class="btn btn--ghost" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call (630) 984-9277</a>
+      <a class="btn btn--primary" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
+      <a class="btn btn--ghost" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call (630) 984-9277</span><span data-l="gu" lang="gu">(630) 984-9277 પર ફોન કરો</span><span data-l="hi" lang="hi">(630) 984-9277 पर फ़ोन करें</span></a>
     </div>
-    <p class="menu__meta">6400 Woodward Ave, Suite A, Downers Grove, IL 60516<br>Monday to Friday, 9 am to 5 pm</p>
-    <button type="button" class="motion-toggle motion-toggle--menu" data-motion-toggle aria-pressed="false">Pause motion</button>
+    <p class="menu__meta">6400 Woodward Ave, Suite A, Downers Grove, IL 60516<br><span data-l="en">Monday to Friday, 9 am to 5 pm</span><span data-l="gu" lang="gu">સોમથી શુક્ર, સવારે 9 થી સાંજે 5</span><span data-l="hi" lang="hi">सोम से शुक्र, सुबह 9 से शाम 5</span></p>
+    <button type="button" class="motion-toggle motion-toggle--menu" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
   </div>
 </dialog>
 
@@ -108,16 +120,16 @@
 </svg></div>
   <div class="wrap phero__in">
     <div>
-      <p class="eyebrow">Photos and videos</p>
-      <h1 id="page-title">Life at <em>the center.</em></h1>
-      <p class="lede">Real days, real people. Every picture here comes from our own Facebook page. Choose any photo to see it larger.</p>
+      <p class="eyebrow"><span data-l="en">Photos and videos</span><span data-l="gu" lang="gu">ફોટા અને વીડિયો</span><span data-l="hi" lang="hi">तस्वीरें और वीडियो</span></p>
+      <h1 id="page-title"><span data-l="en">Life at <em>the center.</em></span><span data-l="gu" lang="gu"><em>સેન્ટરનું</em> જીવન.</span><span data-l="hi" lang="hi"><em>सेंटर का</em> जीवन।</span></h1>
+      <p class="lede"><span data-l="en">Real days, real people. Every picture here comes from our own Facebook page. Choose any photo to see it larger.</span><span data-l="gu" lang="gu">સાચા દિવસો, સાચા લોકો. અહીંનો દરેક ફોટો અમારા પોતાના Facebook પેજ પરથી લેવાયો છે. કોઈ પણ ફોટો મોટો જોવા માટે તેને પસંદ કરો.</span><span data-l="hi" lang="hi">असली दिन, असली लोग। यहाँ की हर तस्वीर हमारे अपने Facebook पेज से ली गई है। किसी भी तस्वीर को बड़ा देखने के लिए उसे चुनें।</span></p>
       <ul class="jump" aria-label="Jump to a group of photos">
-        <li><a href="#together">Together</a></li>
-        <li><a href="#festivals">Festivals</a></li>
-        <li><a href="#making">Making and moving</a></li>
-        <li><a href="#out">Out and about</a></li>
-        <li><a href="#table">At the table</a></li>
-        <li><a href="#video">Moments on video</a></li>
+        <li><a href="#together"><span data-l="en">Together</span><span data-l="gu" lang="gu">સાથે મળીને</span><span data-l="hi" lang="hi">साथ-साथ</span></a></li>
+        <li><a href="#festivals"><span data-l="en">Festivals</span><span data-l="gu" lang="gu">તહેવારો</span><span data-l="hi" lang="hi">त्योहार</span></a></li>
+        <li><a href="#making"><span data-l="en">Making and moving</span><span data-l="gu" lang="gu">બનાવવું અને હલનચલન</span><span data-l="hi" lang="hi">बनाना और हिलना-डुलना</span></a></li>
+        <li><a href="#out"><span data-l="en">Out and about</span><span data-l="gu" lang="gu">બહાર હરવા-ફરવા</span><span data-l="hi" lang="hi">बाहर घूमना-फिरना</span></a></li>
+        <li><a href="#table"><span data-l="en">At the table</span><span data-l="gu" lang="gu">જમવાના ટેબલ પર</span><span data-l="hi" lang="hi">खाने की मेज़ पर</span></a></li>
+        <li><a href="#video"><span data-l="en">Moments on video</span><span data-l="gu" lang="gu">વીડિયોમાં કેટલીક પળો</span><span data-l="hi" lang="hi">वीडियो में कुछ पल</span></a></li>
       </ul>
     </div>
   </div>
@@ -125,7 +137,7 @@
 
 <section class="gal" id="together" aria-labelledby="together-title">
   <div class="wrap">
-    <div class="gal__head reveal"><h2 id="together-title">Together</h2><p>The best part of most days is who you sit next to.</p></div>
+    <div class="gal__head reveal"><h2 id="together-title"><span data-l="en">Together</span><span data-l="gu" lang="gu">સાથે મળીને</span><span data-l="hi" lang="hi">साथ-साथ</span></h2><p><span data-l="en">The best part of most days is who you sit next to.</span><span data-l="gu" lang="gu">મોટા ભાગના દિવસોની સૌથી સારી વાત એ છે કે તમે કોની બાજુમાં બેસો છો.</span><span data-l="hi" lang="hi">ज़्यादातर दिनों की सबसे अच्छी बात यह होती है कि आप किसके पास बैठते हैं।</span></p></div>
     <ul class="gal__grid">
       <li class="w"><a class="shot" href="assets/img/friends-seated-1280.jpg" data-full="assets/img/friends-seated-1280.jpg"><picture><source type="image/webp" srcset="assets/img/friends-seated-640.webp 640w, assets/img/friends-seated-1280.webp 1280w" sizes="(min-width: 760px) 60vw, 100vw"><img src="assets/img/friends-seated-1280.jpg" srcset="assets/img/friends-seated-640.jpg 640w, assets/img/friends-seated-1280.jpg 1280w" sizes="(min-width: 760px) 60vw, 100vw" width="1280" height="1007" alt="Two women sit side by side and smile at the camera, one in a black dotted top and one in a red and orange sari." loading="lazy" decoding="async" style="object-position:50% 30%"></picture><span class="vh"> (view larger)</span></a></li>
       <li class="s"><a class="shot" href="assets/img/picnic-friends-1280.jpg" data-full="assets/img/picnic-friends-1280.jpg"><picture><source type="image/webp" srcset="assets/img/picnic-friends-640.webp 640w, assets/img/picnic-friends-1280.webp 1280w" sizes="(min-width: 760px) 32vw, 50vw"><img src="assets/img/picnic-friends-1280.jpg" srcset="assets/img/picnic-friends-640.jpg 640w, assets/img/picnic-friends-1280.jpg 1280w" sizes="(min-width: 760px) 32vw, 50vw" width="1280" height="720" alt="Two women stand close together under a park shelter on a sunny day, one wearing a straw sun hat." loading="lazy" decoding="async" style="object-position:45% 35%"></picture><span class="vh"> (view larger)</span></a></li>
@@ -144,7 +156,7 @@
 
 <section class="gal ground-cream" id="festivals" aria-labelledby="festivals-title">
   <div class="wrap">
-    <div class="gal__head reveal"><h2 id="festivals-title">Festivals</h2><p>Navratri, Diwali, Tulsi Vivah, Independence Day and more.</p></div>
+    <div class="gal__head reveal"><h2 id="festivals-title"><span data-l="en">Festivals</span><span data-l="gu" lang="gu">તહેવારો</span><span data-l="hi" lang="hi">त्योहार</span></h2><p><span data-l="en">Navratri, Diwali, Tulsi Vivah, Independence Day and more.</span><span data-l="gu" lang="gu">નવરાત્રી, દિવાળી, તુલસી વિવાહ, સ્વતંત્રતા દિવસ અને બીજું ઘણું.</span><span data-l="hi" lang="hi">नवरात्रि, दिवाली, तुलसी विवाह, स्वतंत्रता दिवस और भी बहुत कुछ।</span></p></div>
     <ul class="gal__grid">
       <li class="w"><a class="shot" href="assets/img/garba-dancers-1280.jpg" data-full="assets/img/garba-dancers-1280.jpg"><picture><source type="image/webp" srcset="assets/img/garba-dancers-640.webp 640w, assets/img/garba-dancers-1280.webp 1280w" sizes="(min-width: 760px) 60vw, 100vw"><img src="assets/img/garba-dancers-1280.jpg" srcset="assets/img/garba-dancers-640.jpg 640w, assets/img/garba-dancers-1280.jpg 1280w" sizes="(min-width: 760px) 60vw, 100vw" width="1280" height="917" alt="A group of women in bright festival dress dance garba on a wooden floor, arms raised." loading="lazy" decoding="async" style="object-position:50% 40%"></picture><span class="vh"> (view larger)</span></a></li>
       <li class="s"><a class="shot" href="assets/img/dandiya-line-1280.jpg" data-full="assets/img/dandiya-line-1280.jpg"><picture><source type="image/webp" srcset="assets/img/dandiya-line-640.webp 640w, assets/img/dandiya-line-1280.webp 1280w" sizes="(min-width: 760px) 32vw, 50vw"><img src="assets/img/dandiya-line-1280.jpg" srcset="assets/img/dandiya-line-640.jpg 640w, assets/img/dandiya-line-1280.jpg 1280w" sizes="(min-width: 760px) 32vw, 50vw" width="1280" height="666" alt="Ten women in colorful chaniya choli stand in a row, each holding a pair of dandiya sticks." loading="lazy" decoding="async" style="object-position:50% 50%"></picture><span class="vh"> (view larger)</span></a></li>
@@ -165,7 +177,7 @@
 
 <section class="gal" id="making" aria-labelledby="making-title">
   <div class="wrap">
-    <div class="gal__head reveal"><h2 id="making-title">Making and moving</h2><p>Paper lanterns, coloring, thread, and a beanbag toss on the grass.</p></div>
+    <div class="gal__head reveal"><h2 id="making-title"><span data-l="en">Making and moving</span><span data-l="gu" lang="gu">બનાવવું અને હલનચલન</span><span data-l="hi" lang="hi">बनाना और हिलना-डुलना</span></h2><p><span data-l="en">Paper lanterns, coloring, thread, and a beanbag toss on the grass.</span><span data-l="gu" lang="gu">કાગળના ફાનસ, રંગ પૂરવાનું, દોરાનું કામ, અને ઘાસ પર બીનબેગ ફેંકવાની રમત.</span><span data-l="hi" lang="hi">काग़ज़ के कंदील, रंग भरना, धागे का काम, और घास पर बीनबैग फेंकने का खेल।</span></p></div>
     <ul class="gal__grid">
       <li class="w"><a class="shot" href="assets/img/lantern-craft-smiles-960.jpg" data-full="assets/img/lantern-craft-smiles-960.jpg"><picture><source type="image/webp" srcset="assets/img/lantern-craft-smiles-640.webp 640w, assets/img/lantern-craft-smiles-960.webp 960w" sizes="(min-width: 760px) 60vw, 100vw"><img src="assets/img/lantern-craft-smiles-960.jpg" srcset="assets/img/lantern-craft-smiles-640.jpg 640w, assets/img/lantern-craft-smiles-960.jpg 960w" sizes="(min-width: 760px) 60vw, 100vw" width="960" height="864" alt="Two women at a craft table hold up bright pink paper lanterns they have made, both smiling." loading="lazy" decoding="async" style="object-position:40% 35%"></picture><span class="vh"> (view larger)</span></a></li>
       <li class="s"><a class="shot" href="assets/img/coloring-1024.jpg" data-full="assets/img/coloring-1024.jpg"><picture><source type="image/webp" srcset="assets/img/coloring-640.webp 640w, assets/img/coloring-1024.webp 1024w" sizes="(min-width: 760px) 32vw, 50vw"><img src="assets/img/coloring-1024.jpg" srcset="assets/img/coloring-640.jpg 640w, assets/img/coloring-1024.jpg 1024w" sizes="(min-width: 760px) 32vw, 50vw" width="1024" height="576" alt="Four women hold up pictures they have colored." loading="lazy" decoding="async" style="object-position:40% 50%"></picture><span class="vh"> (view larger)</span></a></li>
@@ -180,7 +192,7 @@
 
 <section class="gal ground-cream" id="out" aria-labelledby="out-title">
   <div class="wrap">
-    <div class="gal__head reveal"><h2 id="out-title">Out and about</h2><p>Temple visits, park picnics and shopping trips.</p></div>
+    <div class="gal__head reveal"><h2 id="out-title"><span data-l="en">Out and about</span><span data-l="gu" lang="gu">બહાર હરવા-ફરવા</span><span data-l="hi" lang="hi">बाहर घूमना-फिरना</span></h2><p><span data-l="en">Temple visits, park picnics and shopping trips.</span><span data-l="gu" lang="gu">મંદિરની મુલાકાતો, પાર્કમાં પિકનિક અને ખરીદી માટેની સફર.</span><span data-l="hi" lang="hi">मंदिर जाना, पार्क में पिकनिक और खरीदारी के लिए बाहर जाना।</span></p></div>
     <ul class="gal__grid">
       <li class="w"><a class="shot" href="assets/img/temple-lawn-1280.jpg" data-full="assets/img/temple-lawn-1280.jpg"><picture><source type="image/webp" srcset="assets/img/temple-lawn-640.webp 640w, assets/img/temple-lawn-1280.webp 1280w" sizes="(min-width: 760px) 60vw, 100vw"><img src="assets/img/temple-lawn-1280.jpg" srcset="assets/img/temple-lawn-640.jpg 640w, assets/img/temple-lawn-1280.jpg 1280w" sizes="(min-width: 760px) 60vw, 100vw" width="1280" height="960" alt="A group of members on the lawn in front of a white carved stone temple." loading="lazy" decoding="async" style="object-position:40% 55%"></picture><span class="vh"> (view larger)</span></a></li>
       <li class="s"><a class="shot" href="assets/img/temple-entrance-1280.jpg" data-full="assets/img/temple-entrance-1280.jpg"><picture><source type="image/webp" srcset="assets/img/temple-entrance-640.webp 640w, assets/img/temple-entrance-1280.webp 1280w" sizes="(min-width: 760px) 32vw, 50vw"><img src="assets/img/temple-entrance-1280.jpg" srcset="assets/img/temple-entrance-640.jpg 640w, assets/img/temple-entrance-1280.jpg 1280w" sizes="(min-width: 760px) 32vw, 50vw" width="1280" height="960" alt="Ten members stand in a row with folded hands outside a sandstone temple entrance." loading="lazy" decoding="async" style="object-position:50% 55%"></picture><span class="vh"> (view larger)</span></a></li>
@@ -197,7 +209,7 @@
 
 <section class="gal" id="table" aria-labelledby="table-title">
   <div class="wrap">
-    <div class="gal__head reveal"><h2 id="table-title">At the table</h2><p>Lunch, cake, and a picnic plate.</p></div>
+    <div class="gal__head reveal"><h2 id="table-title"><span data-l="en">At the table</span><span data-l="gu" lang="gu">જમવાના ટેબલ પર</span><span data-l="hi" lang="hi">खाने की मेज़ पर</span></h2><p><span data-l="en">Lunch, cake, and a picnic plate.</span><span data-l="gu" lang="gu">બપોરનું ભોજન, કેક, અને પિકનિકની પ્લેટ.</span><span data-l="hi" lang="hi">दोपहर का भोजन, केक, और पिकनिक की प्लेट।</span></p></div>
     <ul class="gal__grid">
       <li class="w"><a class="shot" href="assets/img/birthday-cake-1280.jpg" data-full="assets/img/birthday-cake-1280.jpg"><picture><source type="image/webp" srcset="assets/img/birthday-cake-640.webp 640w, assets/img/birthday-cake-1280.webp 1280w" sizes="(min-width: 760px) 60vw, 100vw"><img src="assets/img/birthday-cake-1280.jpg" srcset="assets/img/birthday-cake-640.jpg 640w, assets/img/birthday-cake-1280.jpg 1280w" sizes="(min-width: 760px) 60vw, 100vw" width="1280" height="960" alt="At a birthday party, one woman feeds a piece of cake to another who wears a pink party crown." loading="lazy" decoding="async" style="object-position:65% 40%"></picture><span class="vh"> (view larger)</span></a></li>
       <li class="s"><a class="shot" href="assets/img/meal-table-540.jpg" data-full="assets/img/meal-table-540.jpg"><picture><source type="image/webp" srcset="assets/img/meal-table-540.webp 540w" sizes="(min-width: 760px) 32vw, 50vw"><img src="assets/img/meal-table-540.jpg" srcset="assets/img/meal-table-540.jpg 540w" sizes="(min-width: 760px) 32vw, 50vw" width="540" height="749" alt="Three women sit together at lunch, smiling, with trays of food in front of them." loading="lazy" decoding="async" style="object-position:50% 45%"></picture><span class="vh"> (view larger)</span></a></li>
@@ -212,10 +224,10 @@
   <div class="wrap">
     <div class="band-title reveal">
       <div>
-        <p class="eyebrow">Moments on video</p>
-        <h2 id="video-title">Press play. <em style="color:var(--marigold)">Turn the sound up.</em></h2>
+        <p class="eyebrow"><span data-l="en">Moments on video</span><span data-l="gu" lang="gu">વીડિયોમાં કેટલીક પળો</span><span data-l="hi" lang="hi">वीडियो में कुछ पल</span></p>
+        <h2 id="video-title"><span data-l="en">Press play. <em style="color:var(--marigold)">Turn the sound up.</em></span><span data-l="gu" lang="gu">પ્લે દબાવો. <em style="color:var(--marigold)">અવાજ વધારો.</em></span><span data-l="hi" lang="hi">प्ले दबाइए। <em style="color:var(--marigold)">आवाज़ बढ़ाइए।</em></span></h2>
       </div>
-      <p class="lede" style="color:#E3EFEC">Six short clips from our own reels. Each one starts only when you choose it, and the words under each clip describe what it shows.</p>
+      <p class="lede" style="color:#E3EFEC"><span data-l="en">Six short clips from our own reels. Each one starts only when you choose it, and the words under each clip describe what it shows.</span><span data-l="gu" lang="gu">અમારી પોતાની રીલ્સમાંથી છ ટૂંકી ક્લિપ. દરેક ક્લિપ તમે પસંદ કરો ત્યારે જ શરૂ થાય છે, અને દરેક ક્લિપની નીચેના શબ્દો જણાવે છે કે તેમાં શું દેખાય છે.</span><span data-l="hi" lang="hi">हमारी अपनी रील्स से छह छोटी क्लिप। हर क्लिप तभी शुरू होती है जब आप उसे चुनते हैं, और हर क्लिप के नीचे लिखे शब्द बताते हैं कि उसमें क्या दिखता है।</span></p>
     </div>
     <ul class="clips">
       <li class="reveal"><figure class="clip">
@@ -225,7 +237,7 @@
       Your browser cannot play this video. Women in bright festival dress dance in a circle and tap dandiya sticks together in time.
     </video>
   </div>
-  <figcaption id="vid-garba-dandiya-1-cap"><strong>Garba and dandiya.</strong> Women in bright festival dress dance in a circle and tap dandiya sticks together in time.</figcaption>
+  <figcaption id="vid-garba-dandiya-1-cap"><strong><span data-l="en">Garba and dandiya.</span><span data-l="gu" lang="gu">ગરબા અને દાંડિયા.</span><span data-l="hi" lang="hi">गरबा और डांडिया।</span></strong> <span data-l="en">Women in bright festival dress dance in a circle and tap dandiya sticks together in time.</span><span data-l="gu" lang="gu">ઉત્સવના રંગીન પોશાકમાં બહેનો ગોળ ફરીને ગરબા રમે છે અને તાલ સાથે દાંડિયા અથડાવે છે.</span><span data-l="hi" lang="hi">त्योहार के रंगीन कपड़ों में महिलाएँ घेरे में नाचती हैं और ताल के साथ डांडिया बजाती हैं।</span></figcaption>
 </figure></li>
       <li class="reveal" style="--d:1"><figure class="clip">
   <div class="clip__frame">
@@ -234,7 +246,7 @@
       Your browser cannot play this video. Members sit at long tables with trays of flatbread, vegetables and dal, talking and smiling over lunch.
     </video>
   </div>
-  <figcaption id="vid-fresh-meals-2-cap"><strong>Lunch, together.</strong> Members sit at long tables with trays of flatbread, vegetables and dal, talking and smiling over lunch.</figcaption>
+  <figcaption id="vid-fresh-meals-2-cap"><strong><span data-l="en">Lunch, together.</span><span data-l="gu" lang="gu">સાથે બેસીને ભોજન.</span><span data-l="hi" lang="hi">साथ बैठकर भोजन।</span></strong> <span data-l="en">Members sit at long tables with trays of flatbread, vegetables and dal, talking and smiling over lunch.</span><span data-l="gu" lang="gu">લાંબા ટેબલ પર સભ્યો રોટલી, શાક અને દાળની થાળી સાથે વાતો કરતાં અને હસતાં જમે છે.</span><span data-l="hi" lang="hi">लंबी मेज़ों पर सदस्य रोटी, सब्ज़ी और दाल की थाली के साथ बातें करते और मुस्कुराते हुए खाना खाते हैं।</span></figcaption>
 </figure></li>
       <li class="reveal" style="--d:2"><figure class="clip">
   <div class="clip__frame">
@@ -243,7 +255,7 @@
       Your browser cannot play this video. A dancer in a green and red skirt spins across the room in front of the anniversary banner and gold number 3 balloons.
     </video>
   </div>
-  <figcaption id="vid-anniversary-dance-3-cap"><strong>A dance for the third anniversary.</strong> A dancer in a green and red skirt spins across the room in front of the anniversary banner and gold number 3 balloons.</figcaption>
+  <figcaption id="vid-anniversary-dance-3-cap"><strong><span data-l="en">A dance for the third anniversary.</span><span data-l="gu" lang="gu">ત્રીજી વર્ષગાંઠનું નૃત્ય.</span><span data-l="hi" lang="hi">तीसरी सालगिरह का नृत्य।</span></strong> <span data-l="en">A dancer in a green and red skirt spins across the room in front of the anniversary banner and gold number 3 balloons.</span><span data-l="gu" lang="gu">લીલા અને લાલ ઘાઘરામાં એક નૃત્યાંગના વર્ષગાંઠના બેનર અને સોનેરી 3 ના ફુગ્ગા સામે ઘૂમે છે.</span><span data-l="hi" lang="hi">हरे और लाल घाघरे में एक नर्तकी सालगिरह के बैनर और सुनहरे 3 के गुब्बारों के सामने घूमती हुई नाचती है।</span></figcaption>
 </figure></li>
       <li class="reveal"><figure class="clip">
   <div class="clip__frame">
@@ -252,7 +264,7 @@
       Your browser cannot play this video. A group of members in colorful saris and headscarves perform a garba dance together on a wooden floor.
     </video>
   </div>
-  <figcaption id="vid-community-center-performance-4-cap"><strong>Performing at a community center.</strong> A group of members in colorful saris and headscarves perform a garba dance together on a wooden floor.</figcaption>
+  <figcaption id="vid-community-center-performance-4-cap"><strong><span data-l="en">Performing at a community center.</span><span data-l="gu" lang="gu">કમ્યુનિટી સેન્ટરમાં રજૂઆત.</span><span data-l="hi" lang="hi">कम्युनिटी सेंटर में प्रस्तुति।</span></strong> <span data-l="en">A group of members in colorful saris and headscarves perform a garba dance together on a wooden floor.</span><span data-l="gu" lang="gu">રંગબેરંગી સાડી અને ઓઢણીમાં સભ્યો લાકડાના ફ્લોર પર સાથે ગરબા રજૂ કરે છે.</span><span data-l="hi" lang="hi">रंग-बिरंगी साड़ियों और ओढ़नी में सदस्य लकड़ी के फ़र्श पर मिलकर गरबा प्रस्तुत करते हैं।</span></figcaption>
 </figure></li>
       <li class="reveal" style="--d:1"><figure class="clip">
   <div class="clip__frame">
@@ -261,7 +273,7 @@
       Your browser cannot play this video. Members sit together in rows, listening during the Geeta Jayanti gathering.
     </video>
   </div>
-  <figcaption id="vid-geeta-jayanti-5-cap"><strong>Geeta Jayanti.</strong> Members sit together in rows, listening during the Geeta Jayanti gathering.</figcaption>
+  <figcaption id="vid-geeta-jayanti-5-cap"><strong><span data-l="en">Geeta Jayanti.</span><span data-l="gu" lang="gu">ગીતા જયંતી.</span><span data-l="hi" lang="hi">गीता जयंती।</span></strong> <span data-l="en">Members sit together in rows, listening during the Geeta Jayanti gathering.</span><span data-l="gu" lang="gu">ગીતા જયંતીના કાર્યક્રમમાં સભ્યો હારબંધ બેસીને ધ્યાનથી સાંભળે છે.</span><span data-l="hi" lang="hi">गीता जयंती के कार्यक्रम में सदस्य कतारों में बैठकर ध्यान से सुनते हैं।</span></figcaption>
 </figure></li>
       <li class="reveal" style="--d:2"><figure class="clip">
   <div class="clip__frame">
@@ -270,7 +282,7 @@
       Your browser cannot play this video. A large group gathers for a photo in the decorated main room during the third anniversary celebration.
     </video>
   </div>
-  <figcaption id="vid-anniversary-celebration-6-cap"><strong>Three years, one big photo.</strong> A large group gathers for a photo in the decorated main room during the third anniversary celebration.</figcaption>
+  <figcaption id="vid-anniversary-celebration-6-cap"><strong><span data-l="en">Three years, one big photo.</span><span data-l="gu" lang="gu">ત્રણ વર્ષ, એક મોટો ફોટો.</span><span data-l="hi" lang="hi">तीन साल, एक बड़ी तस्वीर।</span></strong> <span data-l="en">A large group gathers for a photo in the decorated main room during the third anniversary celebration.</span><span data-l="gu" lang="gu">ત્રીજી વર્ષગાંઠની ઉજવણીમાં શણગારેલા મુખ્ય હૉલમાં સૌ એક ફોટા માટે ભેગા થાય છે.</span><span data-l="hi" lang="hi">तीसरी सालगिरह के जश्न में सजे हुए मुख्य हॉल में सब एक तस्वीर के लिए इकट्ठा होते हैं।</span></figcaption>
 </figure></li>
     </ul>
   </div>
@@ -278,10 +290,10 @@
 
 <section class="bye ground-teal-deep on-dark" aria-labelledby="bye-title">
   <div class="wrap bye__in">
-    <h2 id="bye-title" class="bye__gloss reveal" style="font-size:clamp(2.2rem,5vw,4rem)">Pictures are good. A visit is better.</h2>
+    <h2 id="bye-title" class="bye__gloss reveal" style="font-size:clamp(2.2rem,5vw,4rem)"><span data-l="en">Pictures are good. A visit is better.</span><span data-l="gu" lang="gu">ફોટા સારા છે. મુલાકાત તેનાથી પણ સારી છે.</span><span data-l="hi" lang="hi">तस्वीरें अच्छी हैं। मुलाकात उससे भी बेहतर है।</span></h2>
     <div class="actions reveal">
-      <a class="btn btn--gold" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg>Arrange a visit</a>
-      <a class="btn btn--light" href="https://www.facebook.com/lovencareseniorcenter" target="_blank" rel="noopener">More on Facebook<span class="vh"> (opens in a new tab)</span> <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a>
+      <a class="btn btn--gold" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
+      <a class="btn btn--light" href="https://www.facebook.com/lovencareseniorcenter" target="_blank" rel="noopener"><span data-l="en">More on Facebook<span class="vh"> (opens in a new tab)</span></span><span data-l="gu" lang="gu">Facebook પર વધુ જુઓ<span class="vh"> (નવા ટેબમાં ખૂલે છે)</span></span><span data-l="hi" lang="hi">Facebook पर और देखें<span class="vh"> (नए टैब में खुलता है)</span></span> <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a>
     </div>
   </div>
 </section>
@@ -292,50 +304,50 @@
     <div class="footer__brand">
       <a class="footer__badge" href="index.html" aria-label="Love N Care Senior Center, home page"><img src="assets/brand/lovencare-logo-500.png" width="120" height="120" alt="" loading="lazy"></a>
       <p class="footer__name">Love N Care Senior Center</p>
-      <p class="footer__tag">Embracing the Golden Years</p>
-      <p class="footer__home"><span lang="gu">ઘરથી દૂર એક ઘર</span><br>A home away from home</p>
+      <p class="footer__tag"><span data-l="en">Embracing the Golden Years</span><span data-l="gu" lang="gu">સોનેરી વર્ષોને સ્નેહથી વધાવીએ</span><span data-l="hi" lang="hi">सुनहरे वर्षों को स्नेह से अपनाएँ</span></p>
+      <p class="footer__home"><span lang="gu">ઘરથી દૂર એક ઘર</span><br><span data-l="en">A home away from home</span><span data-l="gu" lang="gu">ઘર જેવી હૂંફ, ઘરથી થોડે દૂર</span><span data-l="hi" lang="hi">घर से दूर एक घर</span></p>
     </div>
     <div class="footer__col">
-      <h2 class="footer__h">Find us</h2>
+      <h2 class="footer__h"><span data-l="en">Find us</span><span data-l="gu" lang="gu">અમને મળો</span><span data-l="hi" lang="hi">हमारा पता</span></h2>
       <address>
         6400 Woodward Ave, Suite A<br>Downers Grove, IL 60516
       </address>
-      <p>Monday to Friday, 9:00 am to 5:00 pm<br>Closed Saturday and Sunday</p>
+      <p><span data-l="en">Monday to Friday, 9:00 am to 5:00 pm</span><span data-l="gu" lang="gu">સોમવારથી શુક્રવાર, સવારે 9:00 થી સાંજે 5:00</span><span data-l="hi" lang="hi">सोमवार से शुक्रवार, सुबह 9:00 से शाम 5:00</span><br><span data-l="en">Closed Saturday and Sunday</span><span data-l="gu" lang="gu">શનિવાર અને રવિવારે બંધ</span><span data-l="hi" lang="hi">शनिवार और रविवार को बंद</span></p>
       <p><a href="tel:+16309849277">(630) 984-9277</a><br><a href="mailto:lovencare64@outlook.com">lovencare64@outlook.com</a></p>
-      <p><a href="https://www.google.com/maps/dir/?api=1&destination=6400+Woodward+Ave+Suite+A%2C+Downers+Grove%2C+IL+60516" target="_blank" rel="noopener">Get directions<span class="vh"> (opens Google Maps in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&destination=6400+Woodward+Ave+Suite+A%2C+Downers+Grove%2C+IL+60516" target="_blank" rel="noopener"><span data-l="en">Get directions</span><span data-l="gu" lang="gu">રસ્તો જુઓ</span><span data-l="hi" lang="hi">रास्ता देखें</span><span class="vh"> (opens Google Maps in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></p>
     </div>
     <nav class="footer__col" aria-label="All pages">
-      <h2 class="footer__h">All pages</h2>
+      <h2 class="footer__h"><span data-l="en">All pages</span><span data-l="gu" lang="gu">બધાં પાનાં</span><span data-l="hi" lang="hi">सभी पृष्ठ</span></h2>
       <ul class="footer__links">
-<li><a href="index.html">Home</a></li>
-<li><a href="our-day.html">Our day</a></li>
-<li><a href="getting-started.html">What to expect</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="gallery.html" aria-current="page">Photos</a></li>
-<li><a href="locations.html">Locations</a></li>
-<li><a href="questions.html">Questions and contact</a></li>
-        <li><a href="visit.html">Come for chai: arrange a visit</a></li>
+<li><a href="index.html"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="our-day.html"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="getting-started.html"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="about.html"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="gallery.html" aria-current="page"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="locations.html"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="questions.html"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
+        <li><a href="visit.html"><span data-l="en">Come for chai: arrange a visit</span><span data-l="gu" lang="gu">ચા પીવા આવો: મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">चाय पर आइए: मुलाकात तय करें</span></a></li>
       </ul>
     </nav>
     <div class="footer__col">
-      <h2 class="footer__h">See our days</h2>
+      <h2 class="footer__h"><span data-l="en">See our days</span><span data-l="gu" lang="gu">અમારા દિવસો જુઓ</span><span data-l="hi" lang="hi">हमारे दिन देखें</span></h2>
       <ul class="footer__links">
         <li><a href="https://www.facebook.com/lovencareseniorcenter" target="_blank" rel="noopener">Facebook<span class="vh"> (opens in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></li>
         <li><a href="https://www.instagram.com/lovencareseniorcenter/" target="_blank" rel="noopener">Instagram<span class="vh"> (opens in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></li>
-        <li><a href="gallery.html">Photos and videos</a></li>
+        <li><a href="gallery.html"><span data-l="en">Photos and videos</span><span data-l="gu" lang="gu">ફોટા અને વીડિયો</span><span data-l="hi" lang="hi">तस्वीरें और वीडियो</span></a></li>
       </ul>
-      <button type="button" class="motion-toggle motion-toggle--footer" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button type="button" class="motion-toggle motion-toggle--footer" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
     </div>
   </div>
   <div class="wrap footer__base"><div>
-    <p class="footer__bye"><span lang="gu">આવજો</span> <span>Come again</span></p>
-    <p class="footer__legal">Love N Care Senior Center is an adult day center. Members go home each evening. <a href="about.html#fairness">Non-discrimination statement</a></p>
+    <p class="footer__bye"><span lang="gu">આવજો</span> <span><span data-l="en">Come again</span><span data-l="gu" lang="gu">ફરી પધારજો</span><span data-l="hi" lang="hi">फिर आइएगा</span></span></p>
+    <p class="footer__legal"><span data-l="en">Love N Care Senior Center is an adult day center. Members go home each evening.</span><span data-l="gu" lang="gu">Love N Care Senior Center વડીલો માટેનું ડે સેન્ટર છે. સભ્યો દરરોજ સાંજે ઘરે જાય છે.</span><span data-l="hi" lang="hi">Love N Care Senior Center बुज़ुर्गों के लिए एक डे सेंटर है। सदस्य हर शाम घर लौटते हैं।</span> <a href="about.html#fairness"><span data-l="en">Non-discrimination statement</span><span data-l="gu" lang="gu">ભેદભાવ વિનાની સેવાનું નિવેદન</span><span data-l="hi" lang="hi">भेदभाव रहित सेवा का वक्तव्य</span></a></p>
   </div></div>
 </footer>
 
 <div class="bottombar" role="group" aria-label="Quick actions">
-  <a class="bottombar__btn bottombar__btn--call" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call</a>
-  <a class="bottombar__btn bottombar__btn--visit" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg>Arrange a visit</a>
+  <a class="bottombar__btn bottombar__btn--call" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call</span><span data-l="gu" lang="gu">ફોન કરો</span><span data-l="hi" lang="hi">फ़ोन करें</span></a>
+  <a class="bottombar__btn bottombar__btn--visit" href="questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
 </div>
 
 <div class="toast" role="status" aria-live="polite"></div>

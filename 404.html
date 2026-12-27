@@ -8,7 +8,7 @@
 <meta name="description" content="This page could not be found.">
 <link rel="icon" type="image/png" href="/lovencare-preview/assets/brand/lovencare-logo-500.png">
 <link rel="stylesheet" href="/lovencare-preview/assets/css/site.css">
-<script>(function(d){var c=' js',q=location.search;try{if(sessionStorage.getItem('lnc-text')==='large')c+=' text-large';if(sessionStorage.getItem('lnc-motion')==='off')c+=' motion-off'}catch(e){}if(/[?&]static=1/.test(q))c+=' static';d.documentElement.className+=c})(document)</script>
+<script>(function(d){var c=' js',q=location.search,h=d.documentElement,l=null,m=/[?&]lang=(en|gu|hi)\b/.exec(q);try{if(sessionStorage.getItem('lnc-text')==='large')c+=' text-large';if(sessionStorage.getItem('lnc-motion')==='off')c+=' motion-off'}catch(e){}try{l=localStorage.getItem('lnc-lang')}catch(e){}if(m)l=m[1];if(!l){var n=(navigator.language||'').slice(0,2).toLowerCase();if(n==='gu'||n==='hi')l=n}if(l==='gu'||l==='hi'){h.setAttribute('data-copy',l);h.setAttribute('lang',l)}if(/[?&]static=1/.test(q))c+=' static';h.className+=c})(document)</script>
 </head>
 <body class="">
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs>
@@ -29,23 +29,29 @@
 <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6.500L21 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
-<a class="skip" href="#main">Skip to main content</a>
+<a class="skip" href="#main"><span data-l="en">Skip to main content</span><span data-l="gu" lang="gu">મુખ્ય વિગત પર જાઓ</span><span data-l="hi" lang="hi">मुख्य सामग्री पर जाएँ</span></a>
 <aside class="preview" aria-label="About this preview">
-  <p><strong>Private concept preview</strong> prepared for Love N Care Senior Center. Not the live website. Forms and calls are simulated.</p>
+  <p><span data-l="en"><strong>Private concept preview</strong> prepared for Love N Care Senior Center. Not the live website. Forms and calls are simulated.</span><span data-l="gu" lang="gu"><strong>ખાનગી કન્સેપ્ટ પ્રિવ્યૂ</strong>, Love N Care Senior Center માટે તૈયાર કરેલું. આ સાચી વેબસાઇટ નથી. ફોર્મ અને ફોન ફક્ત નમૂના માટે છે.</span><span data-l="hi" lang="hi"><strong>निजी कॉन्सेप्ट प्रीव्यू</strong>, Love N Care Senior Center के लिए तैयार किया गया। यह असली वेबसाइट नहीं है। फ़ॉर्म और फ़ोन केवल नमूने के लिए हैं।</span></p>
 </aside>
 
 <div class="util">
   <div class="wrap util__in">
-    <p class="util__hello"><span lang="gu">ભલે પધાર્યા</span><span class="util__hello-en">Welcome</span></p>
+    <p class="util__hello"><span lang="gu">ભલે પધાર્યા</span><span class="util__hello-en"><span data-l="en">Welcome</span><span data-l="gu" lang="gu">સ્વાગત છે</span><span data-l="hi" lang="hi">स्वागत है</span></span></p>
     <div class="util__tools">
+      <div class="langswitch" role="group" aria-label="Language / ભાષા / भाषा">
+  <button type="button" class="langswitch__btn" data-copy-lang="en" aria-pressed="true" lang="en">English</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="gu" aria-pressed="false" lang="gu">ગુજરાતી</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+</div>
+
       <div class="textsize" role="group" aria-label="Text size">
-        <span class="textsize__label" aria-hidden="true">Text size</span>
-        <button type="button" class="textsize__btn" data-text="normal" aria-pressed="true"><span aria-hidden="true">A</span><span class="vh">Standard text size</span></button>
-        <button type="button" class="textsize__btn textsize__btn--lg" data-text="large" aria-pressed="false"><span aria-hidden="true">A+</span><span class="vh">Larger text size</span></button>
+        <span class="textsize__label" aria-hidden="true"><span data-l="en">Text size</span><span data-l="gu" lang="gu">અક્ષરનું કદ</span><span data-l="hi" lang="hi">अक्षर का आकार</span></span>
+        <button type="button" class="textsize__btn" data-text="normal" aria-pressed="true"><span aria-hidden="true">A</span><span class="vh"><span data-l="en">Standard text size</span><span data-l="gu" lang="gu">સામાન્ય અક્ષર</span><span data-l="hi" lang="hi">सामान्य अक्षर</span></span></button>
+        <button type="button" class="textsize__btn textsize__btn--lg" data-text="large" aria-pressed="false"><span aria-hidden="true">A+</span><span class="vh"><span data-l="en">Larger text size</span><span data-l="gu" lang="gu">મોટા અક્ષર</span><span data-l="hi" lang="hi">बड़े अक्षर</span></span></button>
       </div>
-      <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false">Pause motion</button>
-      <span class="util__hours">Monday to Friday, 9 am to 5 pm</span>
-      <a class="util__call" href="tel:+16309849277"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call (630) 984-9277</a>
+      <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
+      <span class="util__hours"><span data-l="en">Monday to Friday, 9 am to 5 pm</span><span data-l="gu" lang="gu">સોમથી શુક્ર, સવારે 9 થી સાંજે 5</span><span data-l="hi" lang="hi">सोम से शुक्र, सुबह 9 से शाम 5</span></span>
+      <a class="util__call" href="tel:+16309849277"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call (630) 984-9277</span><span data-l="gu" lang="gu">(630) 984-9277 પર ફોન કરો</span><span data-l="hi" lang="hi">(630) 984-9277 पर फ़ोन करें</span></a>
     </div>
   </div>
 </div>
@@ -57,42 +63,48 @@
     </a>
     <nav class="nav" aria-label="Main">
       <ul>
-<li><a href="/lovencare-preview/index.html">Home</a></li>
-<li><a href="/lovencare-preview/our-day.html">Our day</a></li>
-<li><a href="/lovencare-preview/getting-started.html">What to expect</a></li>
-<li><a href="/lovencare-preview/about.html">About</a></li>
-<li><a href="/lovencare-preview/gallery.html">Photos</a></li>
-<li><a href="/lovencare-preview/locations.html">Locations</a></li>
-<li><a href="/lovencare-preview/questions.html">Questions and contact</a></li>
+<li><a href="/lovencare-preview/index.html"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="/lovencare-preview/our-day.html"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="/lovencare-preview/getting-started.html"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="/lovencare-preview/about.html"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="/lovencare-preview/gallery.html"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="/lovencare-preview/locations.html"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="/lovencare-preview/questions.html"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
       </ul>
     </nav>
-    <a class="btn btn--primary bar__cta" href="/lovencare-preview/questions.html#visit">Arrange a visit</a>
-    <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span>Menu</span></button>
+    <a class="btn btn--primary bar__cta" href="/lovencare-preview/questions.html#visit"><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
+    <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><span><span data-l="en">Menu</span><span data-l="gu" lang="gu">મેનુ</span><span data-l="hi" lang="hi">मेनू</span></span></button>
   </div>
 </header>
 <dialog class="menu" id="menu" aria-labelledby="menu-title">
   <div class="menu__in">
     <div class="menu__top">
-      <p class="menu__title" id="menu-title"><span lang="gu">ભલે પધાર્યા</span> <span>Welcome</span></p>
-      <button type="button" class="menu__close" data-menu-close><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span>Close</span></button>
+      <p class="menu__title" id="menu-title"><span lang="gu">ભલે પધાર્યા</span> <span><span data-l="en">Welcome</span><span data-l="gu" lang="gu">સ્વાગત છે</span><span data-l="hi" lang="hi">स्वागत है</span></span></p>
+      <button type="button" class="menu__close" data-menu-close><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span><span data-l="en">Close</span><span data-l="gu" lang="gu">બંધ કરો</span><span data-l="hi" lang="hi">बंद करें</span></span></button>
     </div>
+    <div class="menu__lang"><div class="langswitch" role="group" aria-label="Language / ભાષા / भाषा">
+  <button type="button" class="langswitch__btn" data-copy-lang="en" aria-pressed="true" lang="en">English</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="gu" aria-pressed="false" lang="gu">ગુજરાતી</button>
+  <button type="button" class="langswitch__btn" data-copy-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+</div>
+</div>
     <nav aria-label="Main, mobile">
       <ul class="menu__list">
-<li><a href="/lovencare-preview/index.html" class="menu__link">Home</a></li>
-<li><a href="/lovencare-preview/our-day.html" class="menu__link">Our day</a></li>
-<li><a href="/lovencare-preview/getting-started.html" class="menu__link">What to expect</a></li>
-<li><a href="/lovencare-preview/about.html" class="menu__link">About</a></li>
-<li><a href="/lovencare-preview/gallery.html" class="menu__link">Photos</a></li>
-<li><a href="/lovencare-preview/locations.html" class="menu__link">Locations</a></li>
-<li><a href="/lovencare-preview/questions.html" class="menu__link">Questions and contact</a></li>
+<li><a href="/lovencare-preview/index.html" class="menu__link"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="/lovencare-preview/our-day.html" class="menu__link"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="/lovencare-preview/getting-started.html" class="menu__link"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="/lovencare-preview/about.html" class="menu__link"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="/lovencare-preview/gallery.html" class="menu__link"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="/lovencare-preview/locations.html" class="menu__link"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="/lovencare-preview/questions.html" class="menu__link"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
       </ul>
     </nav>
     <div class="menu__actions">
-      <a class="btn btn--primary" href="/lovencare-preview/questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg>Arrange a visit</a>
-      <a class="btn btn--ghost" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call (630) 984-9277</a>
+      <a class="btn btn--primary" href="/lovencare-preview/questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
+      <a class="btn btn--ghost" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call (630) 984-9277</span><span data-l="gu" lang="gu">(630) 984-9277 પર ફોન કરો</span><span data-l="hi" lang="hi">(630) 984-9277 पर फ़ोन करें</span></a>
     </div>
-    <p class="menu__meta">6400 Woodward Ave, Suite A, Downers Grove, IL 60516<br>Monday to Friday, 9 am to 5 pm</p>
-    <button type="button" class="motion-toggle motion-toggle--menu" data-motion-toggle aria-pressed="false">Pause motion</button>
+    <p class="menu__meta">6400 Woodward Ave, Suite A, Downers Grove, IL 60516<br><span data-l="en">Monday to Friday, 9 am to 5 pm</span><span data-l="gu" lang="gu">સોમથી શુક્ર, સવારે 9 થી સાંજે 5</span><span data-l="hi" lang="hi">सोम से शुक्र, सुबह 9 से शाम 5</span></p>
+    <button type="button" class="motion-toggle motion-toggle--menu" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
   </div>
 </dialog>
 
@@ -101,12 +113,12 @@
 <section class="lost" aria-labelledby="page-title">
   <div class="wrap">
     <p class="lost__num" aria-hidden="true">404</p>
-    <h1 id="page-title">This page has <em>wandered off.</em></h1>
-    <p class="lede" style="margin:18px auto 0">The door you tried does not open onto anything. These ones do.</p>
+    <h1 id="page-title"><span data-l="en">This page has <em>wandered off.</em></span><span data-l="gu" lang="gu">આ પેજ <em>ક્યાંક ભટકી ગયું છે.</em></span><span data-l="hi" lang="hi">यह पेज <em>कहीं भटक गया है।</em></span></h1>
+    <p class="lede" style="margin:18px auto 0"><span data-l="en">The door you tried does not open onto anything. These ones do.</span><span data-l="gu" lang="gu">તમે જે દરવાજો ખોલવા ગયા તે ક્યાંય ખૂલતો નથી. આ દરવાજા ખૂલે છે.</span><span data-l="hi" lang="hi">आपने जो दरवाज़ा आज़माया वह कहीं नहीं खुलता। ये दरवाज़े खुलते हैं।</span></p>
     <ul>
-      <li><a class="btn btn--primary" href="/lovencare-preview/index.html">Go to the home page</a></li>
-      <li><a class="btn btn--ghost" href="/lovencare-preview/our-day.html">Our day</a></li>
-      <li><a class="btn btn--ghost" href="/lovencare-preview/questions.html">Questions and contact</a></li>
+      <li><a class="btn btn--primary" href="/lovencare-preview/index.html"><span data-l="en">Go to the home page</span><span data-l="gu" lang="gu">હોમ પેજ પર જાઓ</span><span data-l="hi" lang="hi">होम पेज पर जाएँ</span></a></li>
+      <li><a class="btn btn--ghost" href="/lovencare-preview/our-day.html"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+      <li><a class="btn btn--ghost" href="/lovencare-preview/questions.html"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
     </ul>
   </div>
 </section>
@@ -117,50 +129,50 @@
     <div class="footer__brand">
       <a class="footer__badge" href="/lovencare-preview/index.html" aria-label="Love N Care Senior Center, home page"><img src="/lovencare-preview/assets/brand/lovencare-logo-500.png" width="120" height="120" alt="" loading="lazy"></a>
       <p class="footer__name">Love N Care Senior Center</p>
-      <p class="footer__tag">Embracing the Golden Years</p>
-      <p class="footer__home"><span lang="gu">ઘરથી દૂર એક ઘર</span><br>A home away from home</p>
+      <p class="footer__tag"><span data-l="en">Embracing the Golden Years</span><span data-l="gu" lang="gu">સોનેરી વર્ષોને સ્નેહથી વધાવીએ</span><span data-l="hi" lang="hi">सुनहरे वर्षों को स्नेह से अपनाएँ</span></p>
+      <p class="footer__home"><span lang="gu">ઘરથી દૂર એક ઘર</span><br><span data-l="en">A home away from home</span><span data-l="gu" lang="gu">ઘર જેવી હૂંફ, ઘરથી થોડે દૂર</span><span data-l="hi" lang="hi">घर से दूर एक घर</span></p>
     </div>
     <div class="footer__col">
-      <h2 class="footer__h">Find us</h2>
+      <h2 class="footer__h"><span data-l="en">Find us</span><span data-l="gu" lang="gu">અમને મળો</span><span data-l="hi" lang="hi">हमारा पता</span></h2>
       <address>
         6400 Woodward Ave, Suite A<br>Downers Grove, IL 60516
       </address>
-      <p>Monday to Friday, 9:00 am to 5:00 pm<br>Closed Saturday and Sunday</p>
+      <p><span data-l="en">Monday to Friday, 9:00 am to 5:00 pm</span><span data-l="gu" lang="gu">સોમવારથી શુક્રવાર, સવારે 9:00 થી સાંજે 5:00</span><span data-l="hi" lang="hi">सोमवार से शुक्रवार, सुबह 9:00 से शाम 5:00</span><br><span data-l="en">Closed Saturday and Sunday</span><span data-l="gu" lang="gu">શનિવાર અને રવિવારે બંધ</span><span data-l="hi" lang="hi">शनिवार और रविवार को बंद</span></p>
       <p><a href="tel:+16309849277">(630) 984-9277</a><br><a href="mailto:lovencare64@outlook.com">lovencare64@outlook.com</a></p>
-      <p><a href="https://www.google.com/maps/dir/?api=1&destination=6400+Woodward+Ave+Suite+A%2C+Downers+Grove%2C+IL+60516" target="_blank" rel="noopener">Get directions<span class="vh"> (opens Google Maps in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&destination=6400+Woodward+Ave+Suite+A%2C+Downers+Grove%2C+IL+60516" target="_blank" rel="noopener"><span data-l="en">Get directions</span><span data-l="gu" lang="gu">રસ્તો જુઓ</span><span data-l="hi" lang="hi">रास्ता देखें</span><span class="vh"> (opens Google Maps in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></p>
     </div>
     <nav class="footer__col" aria-label="All pages">
-      <h2 class="footer__h">All pages</h2>
+      <h2 class="footer__h"><span data-l="en">All pages</span><span data-l="gu" lang="gu">બધાં પાનાં</span><span data-l="hi" lang="hi">सभी पृष्ठ</span></h2>
       <ul class="footer__links">
-<li><a href="/lovencare-preview/index.html">Home</a></li>
-<li><a href="/lovencare-preview/our-day.html">Our day</a></li>
-<li><a href="/lovencare-preview/getting-started.html">What to expect</a></li>
-<li><a href="/lovencare-preview/about.html">About</a></li>
-<li><a href="/lovencare-preview/gallery.html">Photos</a></li>
-<li><a href="/lovencare-preview/locations.html">Locations</a></li>
-<li><a href="/lovencare-preview/questions.html">Questions and contact</a></li>
-        <li><a href="/lovencare-preview/visit.html">Come for chai: arrange a visit</a></li>
+<li><a href="/lovencare-preview/index.html"><span data-l="en">Home</span><span data-l="gu" lang="gu">હોમ</span><span data-l="hi" lang="hi">होम</span></a></li>
+<li><a href="/lovencare-preview/our-day.html"><span data-l="en">Our day</span><span data-l="gu" lang="gu">અમારો દિવસ</span><span data-l="hi" lang="hi">हमारा दिन</span></a></li>
+<li><a href="/lovencare-preview/getting-started.html"><span data-l="en">What to expect</span><span data-l="gu" lang="gu">શું અપેક્ષા રાખવી</span><span data-l="hi" lang="hi">क्या उम्मीद करें</span></a></li>
+<li><a href="/lovencare-preview/about.html"><span data-l="en">About</span><span data-l="gu" lang="gu">અમારા વિશે</span><span data-l="hi" lang="hi">हमारे बारे में</span></a></li>
+<li><a href="/lovencare-preview/gallery.html"><span data-l="en">Photos</span><span data-l="gu" lang="gu">ફોટા</span><span data-l="hi" lang="hi">तस्वीरें</span></a></li>
+<li><a href="/lovencare-preview/locations.html"><span data-l="en">Locations</span><span data-l="gu" lang="gu">સ્થળો</span><span data-l="hi" lang="hi">स्थान</span></a></li>
+<li><a href="/lovencare-preview/questions.html"><span data-l="en">Questions and contact</span><span data-l="gu" lang="gu">પ્રશ્નો અને સંપર્ક</span><span data-l="hi" lang="hi">सवाल और संपर्क</span></a></li>
+        <li><a href="/lovencare-preview/visit.html"><span data-l="en">Come for chai: arrange a visit</span><span data-l="gu" lang="gu">ચા પીવા આવો: મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">चाय पर आइए: मुलाकात तय करें</span></a></li>
       </ul>
     </nav>
     <div class="footer__col">
-      <h2 class="footer__h">See our days</h2>
+      <h2 class="footer__h"><span data-l="en">See our days</span><span data-l="gu" lang="gu">અમારા દિવસો જુઓ</span><span data-l="hi" lang="hi">हमारे दिन देखें</span></h2>
       <ul class="footer__links">
         <li><a href="https://www.facebook.com/lovencareseniorcenter" target="_blank" rel="noopener">Facebook<span class="vh"> (opens in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></li>
         <li><a href="https://www.instagram.com/lovencareseniorcenter/" target="_blank" rel="noopener">Instagram<span class="vh"> (opens in a new tab)</span> <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-out"/></svg></a></li>
-        <li><a href="/lovencare-preview/gallery.html">Photos and videos</a></li>
+        <li><a href="/lovencare-preview/gallery.html"><span data-l="en">Photos and videos</span><span data-l="gu" lang="gu">ફોટા અને વીડિયો</span><span data-l="hi" lang="hi">तस्वीरें और वीडियो</span></a></li>
       </ul>
-      <button type="button" class="motion-toggle motion-toggle--footer" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button type="button" class="motion-toggle motion-toggle--footer" data-motion-toggle aria-pressed="false"><span data-l="en">Pause motion</span><span data-l="gu" lang="gu">હલનચલન રોકો</span><span data-l="hi" lang="hi">हलचल रोकें</span></button>
     </div>
   </div>
   <div class="wrap footer__base"><div>
-    <p class="footer__bye"><span lang="gu">આવજો</span> <span>Come again</span></p>
-    <p class="footer__legal">Love N Care Senior Center is an adult day center. Members go home each evening. <a href="/lovencare-preview/about.html#fairness">Non-discrimination statement</a></p>
+    <p class="footer__bye"><span lang="gu">આવજો</span> <span><span data-l="en">Come again</span><span data-l="gu" lang="gu">ફરી પધારજો</span><span data-l="hi" lang="hi">फिर आइएगा</span></span></p>
+    <p class="footer__legal"><span data-l="en">Love N Care Senior Center is an adult day center. Members go home each evening.</span><span data-l="gu" lang="gu">Love N Care Senior Center વડીલો માટેનું ડે સેન્ટર છે. સભ્યો દરરોજ સાંજે ઘરે જાય છે.</span><span data-l="hi" lang="hi">Love N Care Senior Center बुज़ुर्गों के लिए एक डे सेंटर है। सदस्य हर शाम घर लौटते हैं।</span> <a href="/lovencare-preview/about.html#fairness"><span data-l="en">Non-discrimination statement</span><span data-l="gu" lang="gu">ભેદભાવ વિનાની સેવાનું નિવેદન</span><span data-l="hi" lang="hi">भेदभाव रहित सेवा का वक्तव्य</span></a></p>
   </div></div>
 </footer>
 
 <div class="bottombar" role="group" aria-label="Quick actions">
-  <a class="bottombar__btn bottombar__btn--call" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call</a>
-  <a class="bottombar__btn bottombar__btn--visit" href="/lovencare-preview/questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg>Arrange a visit</a>
+  <a class="bottombar__btn bottombar__btn--call" href="tel:+16309849277"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span data-l="en">Call</span><span data-l="gu" lang="gu">ફોન કરો</span><span data-l="hi" lang="hi">फ़ोन करें</span></a>
+  <a class="bottombar__btn bottombar__btn--visit" href="/lovencare-preview/questions.html#visit"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-door"/></svg><span data-l="en">Arrange a visit</span><span data-l="gu" lang="gu">મુલાકાત ગોઠવો</span><span data-l="hi" lang="hi">मुलाकात तय करें</span></a>
 </div>
 
 <div class="toast" role="status" aria-live="polite"></div>
